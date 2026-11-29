@@ -49,3 +49,7 @@ See the [Stage 3 report](stage-3-report.md).
 
 - Compare offline RRF with constant 60, depth 100 per component, equal weights, one-based ranks, and ascending chunk ID ties. Keep DEV-04 in all-pair metrics as a single-chunk miss.
 - Hybrid preserved BM25’s eight formal top-ten hits and reached seven everyday top-ten hits. Keep the original component rankings and the fixed fusion settings. [Stage 4C report](stage-4c-report.md)
+
+## Stage 5 preprocessing regression
+
+- The Stage 5 command passes Configuration C explicitly as `chunk_size=2000` and `chunk_overlap=200` through the existing preprocessing pipeline. Its regression test extracts the four development statutes into a temporary output and checks all 168 chunk records against the frozen Configuration C export.
