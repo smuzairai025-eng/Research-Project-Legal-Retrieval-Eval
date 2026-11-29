@@ -53,3 +53,4 @@ See the [Stage 3 report](stage-3-report.md).
 ## Stage 5 preprocessing regression
 
 - The Stage 5 command passes Configuration C explicitly as `chunk_size=2000` and `chunk_overlap=200` through the existing preprocessing pipeline. Its regression test extracts the four development statutes into a temporary output and checks all 168 chunk records against the frozen Configuration C export.
+- Stage 5 locally prepared 2,208 eligible documents and 57,936 chunks. Freeze the versioned Stage 5 export and keep it separate from the Stage 4 prototype. Full-corpus indexing awaits approval. [Stage 5 report](stage-5-report.md)
