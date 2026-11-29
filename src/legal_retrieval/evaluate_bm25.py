@@ -1,6 +1,7 @@
 """Evaluate paired development questions against provisional evidence labels."""
 
 import argparse
+from collections.abc import Callable
 from hashlib import file_digest
 import json
 from pathlib import Path
@@ -26,7 +27,11 @@ def score_ranking(ranking: list[dict], relevant: set[str]) -> dict:
     }
 
 
-def evaluate(index: dict, pairs: list[dict]) -> tuple[list[dict], dict]:
+def evaluate(
+    index: dict, pairs: list[dict], *,
+    retrieve: Callable[[str, str, str], list[dict]] | None = None,
+    retrieval_metadata: dict | None = None,
+) -> tuple[list[dict], dict]:
     """Return saved query rankings, aggregate metrics, and everyday-minus-formal changes."""
     queries = []
     differences = []
@@ -46,7 +51,10 @@ def evaluate(index: dict, pairs: list[dict]) -> tuple[list[dict], dict]:
         scores = {}
         for formulation in FORMULATIONS:
             query = pair[f"{formulation}_question"]
-            ranking = search(index, query, len(index["chunks"]))
+            ranking = (
+                search(index, query, len(index["chunks"])) if retrieve is None
+                else retrieve(pair_id, formulation, query)
+            )
             scores[formulation] = metrics = score_ranking(ranking, relevant)
             queries.append({
                 "pair_id": pair_id, "formulation": formulation, "query": query,
@@ -87,7 +95,8 @@ def evaluate(index: dict, pairs: list[dict]) -> tuple[list[dict], dict]:
         }
     return queries, {
         "chunks_sha256": index["chunks_sha256"],
-        "tokenizer": index["tokenizer"], "k1": index["k1"], "b": index["b"],
+        **(retrieval_metadata if retrieval_metadata is not None else
+           {"tokenizer": index["tokenizer"], "k1": index["k1"], "b": index["b"]}),
         "pairs": len(pairs), "covered_pairs": sum(row["evidence_covered"] for row in differences),
         "verification_status": "pending_human_verification",
         "aggregates": groups, "paired_differences": differences,

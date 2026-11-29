@@ -1,0 +1,44 @@
+{
+  "tiktoken": "0.12.0",
+  "encoding": "cl100k_base",
+  "chunks_sha256": "e5cbaa3bd1d8db0d38f136c9322e883a5aecd9963f926243daaf6bdff93bdbab",
+  "pairs_sha256": "0f8104358c85003e4c5fb911649408d6b7ba1f602de57880e3bd9786f78b36f6",
+  "documents": {
+    "inputs": 890,
+    "characters": 1282543,
+    "tokens": 300108,
+    "min_tokens_per_input": 30,
+    "max_tokens_per_input": 719,
+    "sequential_batch_token_counts": [
+      21350,
+      19686,
+      19797,
+      21969,
+      20466,
+      24103,
+      24821,
+      25064,
+      24161,
+      23856,
+      22670,
+      16470,
+      18953,
+      16742
+    ]
+  },
+  "queries": {
+    "inputs": 20,
+    "characters": 2541,
+    "tokens": 594,
+    "min_tokens_per_input": 19,
+    "max_tokens_per_input": 50,
+    "sequential_batch_token_counts": [
+      594
+    ]
+  },
+  "prototype_total_tokens": 300702,
+  "prototype_estimated_usd": 0.00601404,
+  "full_corpus_c_estimated_chunk_characters": 67765933.39621426,
+  "full_corpus_c_estimated_document_tokens": 15856855,
+  "full_corpus_c_estimated_usd": 0.3171371055733971
+}

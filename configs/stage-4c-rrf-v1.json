@@ -1,0 +1,10 @@
+{
+  "rrf_constant": 60,
+  "bm25_depth": 100,
+  "dense_depth": 100,
+  "bm25_weight": 1,
+  "dense_weight": 1,
+  "rank_base": 1,
+  "tie_break": "ascending_chunk_id",
+  "missing_contribution": 0
+}

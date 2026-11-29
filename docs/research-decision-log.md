@@ -38,3 +38,14 @@ See the [Stage 3 report](stage-3-report.md).
 - Configuration C is approved for the retrieval prototype. Use the versioned 2,000/200 chunk export as the shared BM25, dense and hybrid input. Preserve earlier exports and experiments.
 - Keep DEV-04 as a single-chunk evidence coverage failure. Record both partial chunks separately. Candidate relevance labels await human verification.
 - Record BM25 development scores as a descriptive baseline with fixed parameters. [Stage 4A report](stage-4a-report.md)
+
+## Stage 4B provider revision
+
+- Use OpenAI `text-embedding-3-small` at 1,536 dimensions and cosine similarity for the dense prototype. Start with synchronous batches of 64 texts and use the Configuration C frozen inputs and Stage 4A evaluation protocol.
+- The Gemini preflight is historical. The user confirmed the OpenAI US$0.10 prototype spending cap and the dedicated Qdrant collection. Conservative adaptive limiting is approved when exact project quotas are unavailable. [Historical Gemini preflight](stage-4b-gemini-preflight.md) · [OpenAI preflight](stage-4b-openai-preflight.md)
+- Stage 4B completed on the frozen Configuration C dataset using exact Qdrant cosine search. Authenticated OpenAI responses reported 5,000 RPM and 1,000,000 TPM. Preserve the separate BM25 and dense scoring artifacts. [Stage 4B report](stage-4b-report.md)
+
+## Stage 4C fixed fusion
+
+- Compare offline RRF with constant 60, depth 100 per component, equal weights, one-based ranks, and ascending chunk ID ties. Keep DEV-04 in all-pair metrics as a single-chunk miss.
+- Hybrid preserved BM25’s eight formal top-ten hits and reached seven everyday top-ten hits. Keep the original component rankings and the fixed fusion settings. [Stage 4C report](stage-4c-report.md)
