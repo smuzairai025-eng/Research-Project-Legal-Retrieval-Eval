@@ -1,0 +1,814 @@
+{
+  "batch": "01",
+  "seed": 20261129,
+  "input_sha256": {
+    "corpus_manifest.jsonl": "7db60cb193a566874908a6830059045273b224a11bd079203d0fff8904905ab7",
+    "pages.jsonl": "bae6754ed14f248b3085badd513f602a69c9da09caac171a7de661ad977fe39c",
+    "chunks.jsonl": "1eb2b38efd2e25839ab969c199792c673c5fc6ef87bef90f8cd4a6d43d9cfc2c"
+  },
+  "reviewed_prefix_sizes": {
+    "Federal": 16,
+    "Punjab": 11,
+    "Sindh": 21
+  },
+  "candidates": [
+    {
+      "candidate_id": "B01-01",
+      "jurisdiction": "Federal",
+      "sample_rank": 3,
+      "instrument": "Associated Press of Pakistan Corporation Ordinance, 2002",
+      "instrument_type": "Ordinance",
+      "subject": "Public media",
+      "structure": "qualified",
+      "information_need_type": "location and approval",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Associated Press of Pakistan Corporation Ordinance, 2002.pdf",
+      "pdf_sha256": "dae76e79a2a686e606d08f03dba176941630d12a20ffad126ff0251c650254be",
+      "document_id": "745dabafa0682ccc45b46e9f2562f9d195076896fd67e8e5e5e644ff8f59fb9a",
+      "scope_pdf_page": 3,
+      "scope_basis": "President of the Islamic Republic of Pakistan is pleased to make and promulgate",
+      "provision": "§4",
+      "pdf_page": 4,
+      "supporting_passage": "4. Headquarters of the Corporation.___ The headquarters of the corporation shall be at Islamabad and the corporation may establish its Bureaus or constitute its Stations at such places, both within and abroad as the Board may, with the approval of the Federal Government, decide.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "9f54057d883d17b443cdb56ea95fa22be79d43ed3351fedd3b0d0bcbc1ce25b9",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            281
+          ]
+        }
+      ],
+      "selection_reason": "Headquarters and discretionary bureau siting with federal approval.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-02",
+      "jurisdiction": "Federal",
+      "sample_rank": 7,
+      "instrument": "Pakistan Armed Forces Nursing Service Act, 1952",
+      "instrument_type": "Act",
+      "subject": "Public-sector nursing",
+      "structure": "qualified",
+      "information_need_type": "eligibility exception",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Pakistan Armed Forces Nursing Service Act, 1952.pdf",
+      "pdf_sha256": "9ae2ac8354b176e53e08659d66e260fec812d3e6873ed6a591c765fcd5e601e7",
+      "document_id": "96328f7127738c1490bff62b9e49c8b61f42ec9a9c79eadea94adfa07e524c16",
+      "scope_pdf_page": 2,
+      "scope_basis": "wherever they may be",
+      "provision": "§6(1) and proviso",
+      "pdf_page": 3,
+      "supporting_passage": "6. Eligibility for appointment.__(1) Any female citizen 3[* * *] shall be eligible for appointment as an officer in the 1[Pakistan Armed Forces Nursing Service] and, if she satisfies the prescribed conditions, may be appointed thereto in the manner laid down in section 5 of this Act: Provided that a woman who is not a citizen of Pakistan but who otherwise fulfils the conditions laid down by, or under this section for a citizen of Pakistan, may, with the consent of the 2[Federal Government], signified in writing, be appointed as an officer in the 1[Pakistan Armed Forces Nursing Service].",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "bb5f4a909a5c043cb894e64af1d889e8b86eb7742277f6ae17416f30a41de771",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            601
+          ]
+        }
+      ],
+      "selection_reason": "The complete eligibility subrule includes the written-consent exception.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-03",
+      "jurisdiction": "Federal",
+      "sample_rank": 8,
+      "instrument": "Companies (Appointment of Trustees) Act, 1972",
+      "instrument_type": "Act",
+      "subject": "Corporate administration",
+      "structure": "single clause",
+      "information_need_type": "resignation procedure",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Companies (Appointment of Trustees) Act, 1972.pdf",
+      "pdf_sha256": "ae0cdbb89ccc7453673e2bd6a0a36b577bb741a13155028bfe955e3925f8e3cb",
+      "document_id": "e6ee8f53449126f4dc078b229cc44d7bb46fb25d9156dd42ebef2730f94ed203",
+      "scope_pdf_page": 2,
+      "scope_basis": "It extends to the whole of Pakistan.",
+      "provision": "§4(3)",
+      "pdf_page": 2,
+      "supporting_passage": "(3) The trustee may, by writing under his own hand addressed to the Federal Government, resign his office.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "190c35b2a7aab7cb886f08571e43b861de8d6dfcdde2c2cb793e34edc6826604",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            107
+          ]
+        }
+      ],
+      "selection_reason": "A complete written resignation mechanism with an identified recipient.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-04",
+      "jurisdiction": "Federal",
+      "sample_rank": 9,
+      "instrument": "Microfinance Institutions Ordinance, 2001",
+      "instrument_type": "Ordinance",
+      "subject": "Financial regulation",
+      "structure": "qualified",
+      "information_need_type": "restricted designation",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Microfinance Institutions Ordinance, 2001.pdf",
+      "pdf_sha256": "ce667c19c1b8f6d82ff17d553e666d9f78a4f6ec1c31278e03897e510756cdb5",
+      "document_id": "b0a2eaeceb438617a89a0919b0e051f5acb1cb711ac0fe041c8aebf26fc0c405",
+      "scope_pdf_page": 3,
+      "scope_basis": "It extends to the whole of Pakistan",
+      "provision": "§5(1)",
+      "pdf_page": 5,
+      "supporting_passage": "5. Name.___ (1) No person other than a licensed microfinance bank shall use with its name the words “Microfinance Bank” or “MFB” or its derivatives or any words or letters which convey that it is a microfinance bank.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "6918998aa41fdfbbbb71d89b44faed44940df159baa6f59cc613bd7f57860737",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            218
+          ]
+        }
+      ],
+      "selection_reason": "Identifies the licensing condition and protected business designations.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-05",
+      "jurisdiction": "Federal",
+      "sample_rank": 10,
+      "instrument": "Offences in Respect of Banks (Special Courts) Ordinance, 1984",
+      "instrument_type": "Ordinance",
+      "subject": "Court allocation",
+      "structure": "multiple clauses",
+      "information_need_type": "forum and designation power",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Offences in Respect of Banks (Special Courts) Ordinance, 1984.pdf",
+      "pdf_sha256": "fb8d8e370db43beb848556cee346ea9c8179caa068f76ab1aa9836b619ba0bff",
+      "document_id": "f9c832664288aaed50813bfd8b6742a6476e37062e43df59ed05fc020658926a",
+      "scope_pdf_page": 2,
+      "scope_basis": "It extends to the whole of Pakistan and also applies",
+      "provision": "§4(1)–(2)",
+      "pdf_page": 4,
+      "supporting_passage": "4. Scheduled offence to be tried by Special Court. (1) Notwithstanding anything contained in the Code, the scheduled offences shall be triable exclusively by a Special Court. (2) The Federal Government may, from time to time, by notification in the official Gazette, include in the First Schedule such other offences as it deems necessary or expedient.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "18bd3b4a2ecc61ae8caeea8e85f576dae225c32a9124c81c535ed671deef3378",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            358
+          ]
+        }
+      ],
+      "selection_reason": "Pairs the exclusive forum with the power to add scheduled offences.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-06",
+      "jurisdiction": "Federal",
+      "sample_rank": 13,
+      "instrument": "Islamabad University of Health Sciences and Emerging Technologies, Islamabad Act, 2024",
+      "instrument_type": "Act",
+      "subject": "Higher education",
+      "structure": "qualified",
+      "information_need_type": "admission eligibility and equal treatment",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Islamabad University of Health Sciences and Emerging Technologies, Islamabad Act.pdf",
+      "pdf_sha256": "135ab9ea385a0141b6833586cd56ba37bf7e4a3d23ab20bbf32dba08cb6e15ec",
+      "document_id": "8d01f7b69956f56501e275ce61e95e923e67f8bacd20bc632789a69379877b99",
+      "scope_pdf_page": 3,
+      "scope_basis": "It shall extend to the Islamabad Capital Territory.",
+      "provision": "§6",
+      "pdf_page": 7,
+      "supporting_passage": "6. University open to all classes, creeds, etc.―The University shall be open to all persons of either gender and of whatever religion, race, cast, creed, class, colour or domicile who are academically qualified for admission to the courses of study offered by the University and no such person shall be denied the privileges of the University on the ground of religion, race, caste, creed, class, colour or domicile.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "906192ff7b4411f1f55b25f78d66839df412f444661a4969ec0bb9e9307e34f4",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            426
+          ]
+        }
+      ],
+      "selection_reason": "Includes academic qualification and the protected grounds in one section.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-07",
+      "jurisdiction": "Federal",
+      "sample_rank": 15,
+      "instrument": "National Book Foundation Act, 1972",
+      "instrument_type": "Act",
+      "subject": "Publishing and literacy",
+      "structure": "multiple clauses",
+      "information_need_type": "audit frequency and oversight",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/National Book Foundation Act, 1972.pdf",
+      "pdf_sha256": "66ec602cc25b4dcc13b3a4145df6518c030da3da56709c9dbaac3d482c8f8ed6",
+      "document_id": "0e4c184eac49b50da90dac75a9013f9d9154afc7b6ec5618412e0307c44af828",
+      "scope_pdf_page": 2,
+      "scope_basis": "It extends to the whole of Pakistan.",
+      "provision": "§7",
+      "pdf_page": 4,
+      "supporting_passage": "7. Audit. The accounts of the Foundation shall be audited annually by the Auditor- General of Pakistan and the balance-sheet and statements of assets and liabilities shall be duly considered by the Board of Governors.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "2aa1e98ba9e613699673dd3b476d04e83fb3d0bbe897d955f4e9460393274e6c",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            219
+          ]
+        }
+      ],
+      "selection_reason": "Identifies both the annual auditor and the board review obligation.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-08",
+      "jurisdiction": "Federal",
+      "sample_rank": 16,
+      "instrument": "Inter-Boards Coordination Commission Act, 2023",
+      "instrument_type": "Act",
+      "subject": "Credential recognition",
+      "structure": "single clause",
+      "information_need_type": "defined term",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Inter-Boards Coordination Commission Act, 2023.pdf",
+      "pdf_sha256": "fed8b177395ef742e0a74f6503dbf85df6c4655c7f2558f50b277e3e6605e4f6",
+      "document_id": "dc87d14d2c38c906859e465f405ec99e37ce351c9d273fa07320b2aae756f697",
+      "scope_pdf_page": 3,
+      "scope_basis": "wherever they may be operating in the territorial jurisdiction of Pakistan",
+      "provision": "§2(b)",
+      "pdf_page": 3,
+      "supporting_passage": "(b) “attestation” means attestation of a certificate or diploma or other valid instrument made by IBCC after having been issued by the member examining body or body authorized by the Government;",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "452ab6b052b27a2cfb44d73b749df8dbf3fa9f4394e4ed60c50aa0775f92d734",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            197
+          ]
+        }
+      ],
+      "selection_reason": "The definition identifies both the attesting body and qualifying issuers.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-09",
+      "jurisdiction": "Punjab",
+      "sample_rank": 3,
+      "instrument": "Punjab Daanish Schools and Centers of Excellence Authority Act 2010",
+      "instrument_type": "Act",
+      "subject": "School governance",
+      "structure": "single clause",
+      "information_need_type": "remuneration rule",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/508.pdf",
+      "pdf_sha256": "c30ae3b04c688b7ef83d2248ea5c50c507f7fc2ee5871d565f62c90b613dffc4",
+      "document_id": "ed0b43e97d7f95a2a2f2ccbce7d192c71c9f6c4428047264cf2a9e06713bd4e3",
+      "scope_pdf_page": 3,
+      "scope_basis": "It extends to the whole of the Punjab.",
+      "provision": "§10",
+      "pdf_page": 7,
+      "supporting_passage": "10. Members to act pro bono.– A member of a governing body shall act pro bono and shall not receive any remuneration for any service rendered as the member of the governing body.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "5080fd5b49c447acf4f8e60560b7696e0aea4db7430326372ffbb5007ef5338d",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            179
+          ]
+        }
+      ],
+      "selection_reason": "A standalone governing-body service rule distinct from admissions.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-10",
+      "jurisdiction": "Punjab",
+      "sample_rank": 4,
+      "instrument": "Punjab Land Records Authority Act 2017",
+      "instrument_type": "Act",
+      "subject": "Land records",
+      "structure": "qualified",
+      "information_need_type": "rebuttable presumption",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2680.pdf",
+      "pdf_sha256": "ccfee59fa0a8d5b437c56359ccedd0ac0a57ff38fc23db06c676e2605f6a3858",
+      "document_id": "78b169f8c99b4d3dcddb108c62632a25d92297de9065513cda473cd136c65242",
+      "scope_pdf_page": 3,
+      "scope_basis": "Be it enacted by the Provincial Assembly of the Punjab",
+      "provision": "§16",
+      "pdf_page": 7,
+      "supporting_passage": "16. Presumption in favour of land records.– The land records including the computerized land records managed and maintained by the Authority shall be presumed to be true until the contrary is proved or a new entry is lawfully substituted therefor.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "d998e3e0227b0c8e484ca5ccc08c3200b5abb9994f71f41827686f4327a948b6",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            249
+          ]
+        }
+      ],
+      "selection_reason": "Includes the presumption and both ways it ceases to apply.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-11",
+      "jurisdiction": "Punjab",
+      "sample_rank": 5,
+      "instrument": "Punjab Graveyards (Preservation and Maintenance) Act, 1958",
+      "instrument_type": "Act",
+      "subject": "Graveyard land administration",
+      "structure": "qualified",
+      "information_need_type": "appeal deadline and forum",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/84.pdf",
+      "pdf_sha256": "089c69eb25eaa33740e732bd5685c47f0ba4a4ade7ed55602e591945c4f13bf9",
+      "document_id": "41b9a88fdb9ab8fa60bc59bd182700d1b0d399662e40439bee344b78e68bd851",
+      "scope_pdf_page": 3,
+      "scope_basis": "Miani Sahib Graveyard, Lahore",
+      "provision": "§11",
+      "pdf_page": 5,
+      "supporting_passage": "11. Appeal.– Any person aggrieved by a final order passed by the Tribunal in proceedings under sub-section (1) of section 8 or section 9 or 10 may appeal to the High Court within one month of the date of the order and any order passed by the High Court in appeal shall be final.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "967f07889e4a886bcac8a2ede494b272f341d7e6170a0f62846275372cd24cc4",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            281
+          ]
+        }
+      ],
+      "selection_reason": "Includes covered orders, forum, one-month deadline and finality.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-12",
+      "jurisdiction": "Punjab",
+      "sample_rank": 8,
+      "instrument": "Punjab Safe Cities Authority Act 2016",
+      "instrument_type": "Act",
+      "subject": "Public authority finance",
+      "structure": "single clause",
+      "information_need_type": "budget responsibility and approval",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2619.pdf",
+      "pdf_sha256": "6e734d42f061c7e8ba9700be637a33ef2812d1ea715ed324f1d8a9b196e5e715",
+      "document_id": "d5e66e004bcb9a831b95ca5a6309a699cd23fbdcc0b6b5aeb89ac858080469ed",
+      "scope_pdf_page": 3,
+      "scope_basis": "Be it enacted by Provincial Assembly of the Punjab",
+      "provision": "§12",
+      "pdf_page": 7,
+      "supporting_passage": "12. Budget.– The Management Committee shall prepare, every year, a budget in respect of the next financial year showing the estimated receipts and expenditures of the Authority and shall submit the same to the Authority for approval in such form and at such time as may be prescribed.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "9817028c2dbc64210430fdce57263e6978a86efe13a105d1b199ad7e6ada8ba1",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            287
+          ]
+        }
+      ],
+      "selection_reason": "Specifies who prepares and approves the annual budget and what it contains.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-13",
+      "jurisdiction": "Punjab",
+      "sample_rank": 10,
+      "instrument": "Defence Housing Authority Rawalpindi Act 2013",
+      "instrument_type": "Act",
+      "subject": "Housing governance",
+      "structure": "single clause",
+      "information_need_type": "committee formation power",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2535.pdf",
+      "pdf_sha256": "05d0a179eaf51df21135d392fca808cc4d8812f15c4302898632216151dfa367",
+      "document_id": "c75d3925a8e0d9dfbe832c9f2962b2760d22da29341c32f22cd83c1ed13e45b3",
+      "scope_pdf_page": 2,
+      "scope_basis": "“Government” means Government of the Punjab",
+      "provision": "§14",
+      "pdf_page": 6,
+      "supporting_passage": "14. Committees.– The Governing Body or the Executive Board may constitute such committees as may be necessary for the efficient performance of their respective functions and assign to such committees such functions as may be deemed necessary.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "0182f80b3b0ff9d01c56527af59c77d72d913e695579da8e55c9bd495116f48a",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            244
+          ]
+        }
+      ],
+      "selection_reason": "Identifies who may form committees and assign functions.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-14",
+      "jurisdiction": "Punjab",
+      "sample_rank": 11,
+      "instrument": "Punjab Historical Mosques and Shrines Fund Cess Ordinance, 1960",
+      "instrument_type": "Ordinance",
+      "subject": "Heritage funding",
+      "structure": "multiple clauses",
+      "information_need_type": "enumerated funding sources",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/119.pdf",
+      "pdf_sha256": "3f091ee5ac1d7948605449eaf5cb39767583663be886413968a05bac86266cea",
+      "document_id": "b3068e76053ab319be36e6045d3f66247ae51fec0a999b48f04fcc70c099962e",
+      "scope_pdf_page": 3,
+      "scope_basis": "It extends to the whole of the province",
+      "provision": "§5(2)",
+      "pdf_page": 4,
+      "supporting_passage": "(2) The Fund shall consist of– (i) the proceeds of the cess, after deduction of such expenses of collection and recovery, as may be directed by Government to be deducted; (ii) grants, if any, made by Government; and (iii) Any donations made to the Fund.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "d65bb19239bad26db1d2e9dee4a423e026d07d763e7c5e90eedda4c2170f4814",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            263
+          ]
+        }
+      ],
+      "selection_reason": "Lists all three funding sources and the deduction qualifier.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-15",
+      "jurisdiction": "Sindh",
+      "sample_rank": 5,
+      "instrument": "Sindh Child Protection Authority Act, 2011",
+      "instrument_type": "Act",
+      "subject": "Child protection governance",
+      "structure": "multiple clauses",
+      "information_need_type": "vacancy procedure and continuity",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Child Protection Authority Act,2011[1].pdf",
+      "pdf_sha256": "48943607d25390ac6a44c2b71d38c36a8ffcc0fd831580c347c3a76aeec73ea7",
+      "document_id": "51accd5e991230a2696f19181f022909107f6361c323c1208599d83d00cf0bf1",
+      "scope_pdf_page": 6,
+      "scope_basis": "“Government” means the Government of Sindh",
+      "provision": "§6(1)–(2)",
+      "pdf_page": 8,
+      "supporting_passage": "6. Casual Vacancy. (1) Any vacancy caused due to the death, resignation or removal of a member other than an ex- officio member, shall be filled in by Government through appointment of another person as member who shall hold such office for the unexpired term of his predecessor. (2) No act or proceeding of the Authority shall be invalid merely on the ground of existence of any vacancy, or any defect, in the constitution of the Authority.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "6fae7c6824a7d2a5f7ab8775803caa14aafafce816ada24771403787ebc656c4",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            449
+          ]
+        }
+      ],
+      "selection_reason": "Combines replacement mechanics with continuity of existing acts.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-16",
+      "jurisdiction": "Sindh",
+      "sample_rank": 6,
+      "instrument": "Sind Rented Premises Ordinance, 1979",
+      "instrument_type": "Ordinance",
+      "subject": "Residential tenancy",
+      "structure": "multiple clauses",
+      "information_need_type": "payment procedure, deadline and proof",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Rented Premises Ordinance,1979.pdf",
+      "pdf_sha256": "0626c72d30a0fe817e135cd2d8899b566ad5f92d54be3bf0501a46015a420d0f",
+      "document_id": "91489fcb1bb64242bde7a453c7f9d1a69c0d997c3aed4e13d62af023b254c921",
+      "scope_pdf_page": 3,
+      "scope_basis": "the Governor of Sind is pleased to make and promulgate",
+      "provision": "§10(1)–(4) and proviso",
+      "pdf_page": 6,
+      "supporting_passage": "10. Payment of rent. (1) The rent shall, in the absence of any date fixed in this behalf by mutual agreement between the landlord and tenant, be paid not later than the tenth of the month next following the month for which it is due. (2) The rent shall, as far as may be, be paid to the landlord, who shall acknowledge receipt thereof in writing. (3) Where the landlord has refused or avoided to accept the rent, it may be sent to him by postal money order or, be deposited with the Controller within whose jurisdiction the premises is situate. (4) The written acknowledgement, postal money order receipt or receipt of the Controller, as the case may be, shall be produced and accepted in proof of the payment of the rent: Provided that nothing contained in this section shall apply in the cases pending before the Controllers on the commencement of this Ordinance.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "a99938a28b5c859cdb63938ff8d8448a9f2666d14336c518582b5e8b6528142d",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            888
+          ]
+        }
+      ],
+      "selection_reason": "Preserves default timing, receipt, alternate payment routes, proof and transitional proviso.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-17",
+      "jurisdiction": "Sindh",
+      "sample_rank": 13,
+      "instrument": "Sindh Child Marriages Restraint Act, 2013",
+      "instrument_type": "Act",
+      "subject": "Family law",
+      "structure": "multiple clauses",
+      "information_need_type": "linked definitions and age threshold",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Child Marriages Restraint Act, 2013.pdf",
+      "pdf_sha256": "33035aeec3b90c3a72159ac08cddad05740aad3042cd8aacc5a0c096fe239016",
+      "document_id": "95b02c30805a48ab078e5f31377c933ef6624ff52f3b66c762349517abe5c422",
+      "scope_pdf_page": 1,
+      "scope_basis": "published as an Act of the Legislature of Sindh",
+      "provision": "§2(a)–(b)",
+      "pdf_page": 1,
+      "supporting_passage": "(a) \"child” means a person male or female who is under eighteen years of age; (b) “child marriage” means a marriage to which either of the contracting party is a child;",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "95ea17757780f615ff7bba4686727475d7a0edb4e789960d8a3b50237c5ab6e8",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            175
+          ]
+        }
+      ],
+      "selection_reason": "The two definitions work together without relying on a penalty provision.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-18",
+      "jurisdiction": "Sindh",
+      "sample_rank": 18,
+      "instrument": "Sindh Prohibition of Preparation, Manufacturing, Storage, Sale and Use of Gutka and Manpuri Act, 2019",
+      "instrument_type": "Act",
+      "subject": "Public health regulation",
+      "structure": "single clause",
+      "information_need_type": "scope of prohibition",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Gutka_ Manpuri_Act.pdf",
+      "pdf_sha256": "3ab61969c50275749045501247f1c9cfdd6731498d74325cf06bab26bb463f2c",
+      "document_id": "d814c06169050f8660d8876f8e08cf6bd7735991f35e6376ee588fb967532e5b",
+      "scope_pdf_page": 5,
+      "scope_basis": "It shall extend to the whole of the Province of Sindh",
+      "provision": "§6",
+      "pdf_page": 7,
+      "supporting_passage": "6. Prohibition on owning, operating premises or machinery for manufacture of manpuri, gutka or its derivatives. No person shall own, manage, operate or control any premises, place, equipment or machinery for the purpose of manufacture or production of gutka, manpuri and its derivatives.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "72cceb135798256bcec47f0a0de37195e481e658ac8823328e9533f3927e44de",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            290
+          ]
+        }
+      ],
+      "selection_reason": "A self-contained premises prohibition. Neighboring provisions contain extraction defects and were not used.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-19",
+      "jurisdiction": "Sindh",
+      "sample_rank": 19,
+      "instrument": "Sindh Consumer Protection Rules 2017",
+      "instrument_type": "Rules",
+      "subject": "Consumer administration",
+      "structure": "single clause",
+      "information_need_type": "public access duty",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Consumer Protection Act, 2014.pdf",
+      "pdf_sha256": "700b9e166973a155f3f8265ec92d459b3aa6c603e913fce90b7441ff13631ea6",
+      "document_id": "888217f66b003ad9b8984c4d90e879bc2dd9b1f505b2ac555a39b0c5c03716f1",
+      "scope_pdf_page": 23,
+      "scope_basis": "the Government of Sindh are pleases to make the following rules",
+      "provision": "Rule 25",
+      "pdf_page": 34,
+      "supporting_passage": "25. PUBLIC DISCLOSURE. After pronouncement of the final order by the court, the Council shall obtain a copy of the order and provide easy access of information to the consumers relating to product and services.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "f730f0ce9ec94e084013aa1df9b9a6bd46d534d5d3854b987309aabb209dbcee",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            219
+          ]
+        }
+      ],
+      "selection_reason": "Subordinate rule on access to final orders, with the provincial rule-making notice on a separate page.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    },
+    {
+      "candidate_id": "B01-20",
+      "jurisdiction": "Sindh",
+      "sample_rank": 21,
+      "instrument": "Sindh Right of Children to Free and Compulsory Education Act, 2013",
+      "instrument_type": "Act",
+      "subject": "Compulsory education",
+      "structure": "qualified",
+      "information_need_type": "duty and reasonable excuses",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Right of Children to Free and Compulsory Education Act, 2013.pdf",
+      "pdf_sha256": "b4999c4faf1d713190b2b9e321a6d7427aec9ebcecbaa1b182220422c6ab49b3",
+      "document_id": "2330031a12d4431aeebda2c503d592b516b0efba9c384bce07279fac01fbbc16",
+      "scope_pdf_page": 3,
+      "scope_basis": "It extends to the whole Province of Sindh.",
+      "provision": "§8(1)–(2)",
+      "pdf_page": 7,
+      "supporting_passage": "8. Child to attend school in the neighborhood. (1) The parent or guardian of the child shall, except in the case of a reasonable excuse, cause a child to attend a school until the said child has completed the prescribed education. (2) Reasonable excuse for the purpose of sub-section (1) shall include any of the following cases: - (a) where the school management committee is satisfied that the child is incapable of attending school by reason of any infirmity or lack of capacity or it is not desirable that the child should be compelled to carry on his or her study further; or (b) where there is no school in the reasonable distance.",
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "c6c145585e6277e8ad4820576800bdc82332d0306224733a314cce542ea59efa",
+          "coverage": "full",
+          "excerpt_span": [
+            0,
+            649
+          ]
+        }
+      ],
+      "selection_reason": "The attendance duty and both stated reasonable-excuse categories remain together.",
+      "uncertainty": "Original Drive copy, editorial markers and in-force status await independent review."
+    }
+  ],
+  "rejected": [
+    {
+      "jurisdiction_pool": "Federal",
+      "sample_rank": 1,
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Co-operative Societies Act, 1912.pdf",
+      "document_id": "f823b52fe95dd9fc7f4c9c77ae573d6963343df8a5a661edddbccb615e45066c",
+      "reason": "Historical cooperative text needs separate territorial/adaptation review."
+    },
+    {
+      "jurisdiction_pool": "Federal",
+      "sample_rank": 2,
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Martial Law Regulation No. 60 (Repeal) Act, 1989.pdf",
+      "document_id": "addfaabd708087deefd3232851b61568b9324585187d4baa265c77b3133eb725",
+      "reason": "Repeal-only subject adds no substantive rule for this batch."
+    },
+    {
+      "jurisdiction_pool": "Federal",
+      "sample_rank": 4,
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/West Pakistan Rice (Restrictions on Cultivation) Ordinance, 1959.pdf",
+      "document_id": "89cd602a502334a75283de040f52dc831280ae89796a1eb120b46d3a0813ce12",
+      "reason": "West Pakistan regional instrument, not supported as Federal."
+    },
+    {
+      "jurisdiction_pool": "Federal",
+      "sample_rank": 5,
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/West Pakistan Epidemic Diseases Act, 1958.pdf",
+      "document_id": "e15b455c953476564e6cb9155056ae0fa28e4e371ad5f6ae90243e5d42d9b818",
+      "reason": "West Pakistan regional instrument, not supported as Federal."
+    },
+    {
+      "jurisdiction_pool": "Federal",
+      "sample_rank": 6,
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Special Courts for Speedy Trials (Repeal) Act, 1996.pdf",
+      "document_id": "38ebca56981a5d95750a91b31421388cfb7efa3a897b21a4d0c6a3d8ef981ca2",
+      "reason": "Repeal and savings instrument deprioritized in favor of standalone substantive rules."
+    },
+    {
+      "jurisdiction_pool": "Federal",
+      "sample_rank": 11,
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Supreme Court and High Court (Extension of Jurisdiction to Federally Administere.pdf",
+      "document_id": "44ca5c836796c751c71fe421fe15e8ddcebf33b2763a99eaa13175bdfedd8200",
+      "reason": "Historical former-FATA extension needs territorial-transition review."
+    },
+    {
+      "jurisdiction_pool": "Federal",
+      "sample_rank": 12,
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Dourine Act, 1910.pdf",
+      "document_id": "279ccaef435cb3b79f852ca5acf3e2a018a97ab93f7ae52a4e4560bc2e378dbb",
+      "reason": "Historical animal-disease statute deprioritized where territorial adaptation is unclear."
+    },
+    {
+      "jurisdiction_pool": "Federal",
+      "sample_rank": 14,
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Electoral Rolls Act, 1974(Repeal by No.F.8(9)_2017 dated 23-10-2017).pdf",
+      "document_id": "0d21bad13169eef642f980b812e5441d83a6638a1daa97af7f0289eaea046d99",
+      "reason": "Historical electoral text requires repeal/version review before use."
+    },
+    {
+      "jurisdiction_pool": "Punjab",
+      "sample_rank": 1,
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/173.pdf",
+      "document_id": "1d8605d9194e3cc8462d22de2d2bbb38f54155f8e82abf78c73c919a400d10d9",
+      "reason": "Historical memorial cess overlaps the heritage funding selection."
+    },
+    {
+      "jurisdiction_pool": "Punjab",
+      "sample_rank": 2,
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2821.pdf",
+      "document_id": "70a18854caaf5da7cafa703167072c4df8d4fa739fa565982f13ef00f4102f0a",
+      "reason": "A second education-governance statute would displace a distinct subject."
+    },
+    {
+      "jurisdiction_pool": "Punjab",
+      "sample_rank": 6,
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/217.pdf",
+      "document_id": "d33811efe0fadf7f2ed114e7e3855b05937ba3f861ccd337c04a32fb44f37b45",
+      "reason": "Historical finance provisions contain dates and amendments that would need further review."
+    },
+    {
+      "jurisdiction_pool": "Punjab",
+      "sample_rank": 7,
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/163.pdf",
+      "document_id": "1183503201913fd0eee26ec008635a44ba31d9922e725f04e5019613cedda717",
+      "reason": "Near-duplicate WAPDA property acquisition instruments at ranks 7 and 9."
+    },
+    {
+      "jurisdiction_pool": "Punjab",
+      "sample_rank": 9,
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/160.pdf",
+      "document_id": "2ea6533e6b19d1ebf83a12c7b3ff167652a560d90b3d21874ad16c0dbede7638",
+      "reason": "Near-duplicate WAPDA property acquisition instruments at ranks 7 and 9."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 1,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/General Clauses Act,1897.pdf",
+      "document_id": "6a64df45a6159ff034a7c2f93266134bb2771e827a37a5563f74263decd7c4ec",
+      "reason": "General Clauses Act is a general instrument; Sindh library cover does not establish Sindh scope."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 2,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Partnership Act, 1932 (Amendments upto date).pdf",
+      "document_id": "a62fbdddb882ec2a2db383930704d8b58a2c04bceb0b5e6c655392a1f65f1e1b",
+      "reason": "Base Partnership Act plus Sindh amendment needs provision-specific scope disambiguation."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 3,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Juvenile Justice System Act, 2018. (Amendments upto date).pdf",
+      "document_id": "4df7085895fec170c9d343f0d99e89209db8b7485443c8094af13bcca7c7caa8",
+      "reason": "Juvenile Justice System Act library cover does not establish Sindh legislative scope."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 4,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Domestic Violence (Prevention and Protection) Act, 2013 & Rules, 2016 (Amendments upto date).pdf",
+      "document_id": "d86ea333462f70598cb4debdd2f137b1c1bc535b920c34ae7b68c3709ea858af",
+      "reason": "Paired Act and rules deprioritized to avoid overlapping family-protection subjects."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 7,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Enquiries Act and AntiCorruption Rules, 1993. (Amendments upto date).pdf",
+      "document_id": "44cc700ccd01d05916ade0eb6a44f2dfa682f6d74819e013b18ef484a5c53b60",
+      "reason": "Amended Act and rules packet, deprioritized for a clearer subordinate-law example."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 8,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Anti_rape_act.pdf",
+      "document_id": "bd84ed2c4207c6cd66efb5f957803380826942b55f7f66ad028082bbbc8207da",
+      "reason": "Federal anti-rape compilation in a Sindh folder."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 9,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/ILLEGAL DISPOSSESSION ACT, 2005 .pdf",
+      "document_id": "fb5e4dc3c90c79c9d6a807859da8e7403b3ef4d7b84e5a29f95ec904e80ebb3c",
+      "reason": "General Illegal Dispossession Act; Sindh cover does not establish provincial scope."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 10,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/West Pakistan Family Court Rules,1965..pdf",
+      "document_id": "819761a3407d074b508a4d2d1f1054f116071325cf358c868eece23f36ce2569",
+      "reason": "West Pakistan rules require separate territorial adaptation review."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 11,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/THE TORTURE AND CUSTODIAL DEATH (PREVENTION AND PUNISHMENT) ACT, 2022.pdf",
+      "document_id": "25cb19feb0d12e552cf60d3c4d4cc0c429fb16150233c199753962c0492d6c8d",
+      "reason": "Federal torture statute in a Sindh compilation."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 12,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Mutual  Legal Assistance (Criminal Matters) Act, 2020 (Amendments upto date).pdf",
+      "document_id": "92c22562896403719428a6da26cabad1b2a44eff8f60fcaa9ef82bf9a707b99a",
+      "reason": "Federal mutual legal assistance statute in a Sindh compilation."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 14,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh_Child_Marriages_Restraint_Rules,_2016.pdf",
+      "document_id": "b3eb3b922f427c82c234e3f870c648f6f5528251c44c879c069ef57b190a4307",
+      "reason": "Companion rules overlap the selected child marriages Act and contain template filler."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 15,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Civil Court Ordinance,1962 Final.pdf",
+      "document_id": "169d65370b65506327ca2adf9cd720a81777e3f1edc3292d400f9b5053c12419",
+      "reason": "Extent line combines four jurisdiction names, so scope is ambiguous in this extraction."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 16,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/THE SINDH CONTROL OF NARCOTIC SUBSTANCES ACT, 2024..pdf",
+      "document_id": "d791c12de21adb0e313a51d76290c7f495d498bd46e566a65e16ef01824cd0ae",
+      "reason": "Another public-health enforcement instrument would overlap the selected provincial example."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 17,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/SINDH CRIMINAL PROSECUTION SERVICE ACT,2009 AMENDMENT UPTO DATE-2025.pdf",
+      "document_id": "9e5f96d21dbc9893351603474dab852cc9359140746ab0adb90ecf2afd0e49aa",
+      "reason": "Overlapping prosecution-service compilations, including the related copy at rank 24."
+    },
+    {
+      "jurisdiction_pool": "Sindh",
+      "sample_rank": 20,
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Witness Protection Act, 2013 (Amendments upto date).pdf",
+      "document_id": "ab8cf0a59cf727feb8ac42e39653469f680cb781901a6a04953ed685ed51121a",
+      "reason": "Witness-protection subject deprioritized in favor of a wider mix of civil and administrative needs."
+    }
+  ]
+}
