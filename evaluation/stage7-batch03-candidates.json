@@ -1,0 +1,1073 @@
+{
+  "batch": "03",
+  "split": "held_out_test_candidate_sources",
+  "seed": 20261203,
+  "jurisdiction_counts": {
+    "Federal": 4,
+    "Khyber Pakhtunkhwa": 4,
+    "Punjab": 6,
+    "Sindh": 6
+  },
+  "frozen_sha256": {
+    "corpus_manifest.jsonl": "7db60cb193a566874908a6830059045273b224a11bd079203d0fff8904905ab7",
+    "pages.jsonl": "bae6754ed14f248b3085badd513f602a69c9da09caac171a7de661ad977fe39c",
+    "chunks.jsonl": "1eb2b38efd2e25839ab969c199792c673c5fc6ef87bef90f8cd4a6d43d9cfc2c"
+  },
+  "reviewed_prefix_sizes": {
+    "FS": 6,
+    "FL": 1,
+    "KS": 6,
+    "KL": 1,
+    "PS": 9,
+    "PL": 2,
+    "SS": 14,
+    "SL": 11
+  },
+  "supplemental_scope_leads": {
+    "SX1": "Sindh Incumbered Estates Act, 1896.pdf",
+    "SX2": "Sindh Revenue Jurisdiction Act, 1876.pdf",
+    "SX3": "Insolvancy (Karachi Division) Act,1909.pdf",
+    "SX4": "Sind Textile Board Ordinance, 1949.pdf"
+  },
+  "prior_document_ids_excluded": 57,
+  "exclusion_inputs_sha256": {
+    "evaluation/stage7-batch01-candidates.json": "369dff7330097a21bfd7fc8ac38a7cb228cdcad2a9ed5988f87c335b8c98e6b3",
+    "evaluation/stage7-batch02-candidates.json": "aace97b69e6daa9e730cfaadc9f061357a7ad5a9bf14e2ef5a503bb94058303d",
+    "evaluation/development-pairs-c-v1.json": "0f8104358c85003e4c5fb911649408d6b7ba1f602de57880e3bd9786f78b36f6",
+    "data/processed/prototype-c-v1/corpus_manifest.jsonl": "f37164d194b25f6c9e78ebadc3d9236f3daf5fb186c1ea52fa00908af078cdbe"
+  },
+  "candidates": [
+    {
+      "candidate_id": "B03-01",
+      "queue_position": "FS3",
+      "jurisdiction": "Federal",
+      "instrument": "National Agri-trade and Food Safety Authority Act, 2026",
+      "instrument_type": "Act",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/National Agri-trade and Food Safety Authority Act, 2026.pdf",
+      "document_id": "ee333d4afedbb71b03f8ea60726ac8577b0dc9f91df81dbd43d713bf0797344f",
+      "pdf_sha256": "47aaa43b9f5ef067812909e1b1b8c6b1a2f21a213c6402ce3606ccb62d87eb80",
+      "instrument_pdf_pages": 23,
+      "identity_pdf_page": 4,
+      "printed_identity_anchor": "National Agri-trade and Food Safety Authority Act, 2026",
+      "scope_pdf_page": 4,
+      "scope_basis": "whole of Pakistan",
+      "subject": "Food regulation",
+      "structure": "multiple clauses",
+      "information_need_type": "disclosure exceptions and consequence",
+      "provision": "s. 42",
+      "pdf_page": 23,
+      "supporting_passage": "42. Confidentiality of data.—(1) Subject to the Right of Access to Information Act, 2017 (XXXIV of 2017), no information relating to any business operator, obtained by the Authority in the course of official controls under this Act, shall be disclosed without the prior written consent of the business operator, except— (a) in accordance with the directions of the Board, to the extent necessary for the purposes of this Act; (b) for the purposes of any proceedings for an offence under this Act, or for any report of such proceedings; or (c) in compliance with an order of a court of competent jurisdiction. (2) Any person who discloses information in contravention of sub-section (1) shall be liable for proceedings of misconduct in accordance with the provisions of this Act or regulations made thereunder.",
+      "pdf_page_cleaned_char_span": [
+        1656,
+        2484
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "5c3e4b19440f918bfb9067f645eec823c6dd825c56961bafcfe46c40420271e6",
+          "coverage": "partial",
+          "pdf_page_cleaned_char_span": [
+            1656,
+            1985
+          ]
+        },
+        {
+          "chunk_id": "f6aa37428520edfc70c5c3d205fc8d06ce32633f22f2ee828d487e5ab1864b12",
+          "coverage": "partial",
+          "pdf_page_cleaned_char_span": [
+            1846,
+            2484
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": false,
+      "selection_reason": "All three exceptions, the overriding access statute and the consequence are included.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-02",
+      "queue_position": "FS4",
+      "jurisdiction": "Federal",
+      "instrument": "Legal Aid and Justice Authority Act, 2020",
+      "instrument_type": "Act",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Legal Aid and Justice Authority Act, 2020.pdf",
+      "document_id": "d9711b955c2d294be3e6c320bd48a8c45a2eff12645683aa4e825439c62c6ddb",
+      "pdf_sha256": "27e53dbffaebdc7074952b9145d7e598239027419f2595c753e366d0f62a143f",
+      "instrument_pdf_pages": 9,
+      "identity_pdf_page": 3,
+      "printed_identity_anchor": "Legal Aid and Justice Authority Act, 2020",
+      "scope_pdf_page": 3,
+      "scope_basis": "whole of Pakistan",
+      "subject": "Legal aid",
+      "structure": "qualified",
+      "information_need_type": "revocation trigger and recovery",
+      "provision": "s. 10",
+      "pdf_page": 7,
+      "supporting_passage": "10. Revocation of legal aid.—Where after the assessment for the purpose of grant of legal, financial or other assistance or release thereof, the Authority comes to the conclusion that the applicant was not eligible to receive the same due to filing of applications, affidavits or documents in relation thereto which are found to contain false particulars, the Authority may revoke the legal, financial or other assistance and take steps for the recovery of any amount undeservedly released to the applicant.",
+      "pdf_page_cleaned_char_span": [
+        1711,
+        2222
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "c1caa560dadae9ce39f5d0f9613c436c386ed0b0542a6100d799d86ee33e3754",
+          "coverage": "partial",
+          "pdf_page_cleaned_char_span": [
+            1711,
+            1910
+          ]
+        },
+        {
+          "chunk_id": "ea4a710e322804cc80910253a91bce9fc0eb899ab80080122341e4346bf615c1",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1711,
+            2222
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Includes false particulars, the eligibility finding and both discretionary remedies.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-03",
+      "queue_position": "FS6",
+      "jurisdiction": "Federal",
+      "instrument": "Sale of Goods Act, 1930",
+      "instrument_type": "Act",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Sale of Goods Act, 1930.pdf",
+      "document_id": "26d4befd2f78f68786e8005ab1b3611c683776eab8e5c5f175b6ec99d4506b51",
+      "pdf_sha256": "ac89374529aa0d4929fa1feb5fefc6106c0513187dfde2d8b05ce9042e2a5fd8",
+      "instrument_pdf_pages": 19,
+      "identity_pdf_page": 5,
+      "printed_identity_anchor": "Sale of Goods Act, 1930",
+      "scope_pdf_page": 5,
+      "scope_basis": "whole of Pakistan",
+      "subject": "Commercial sale",
+      "structure": "qualified",
+      "information_need_type": "implied condition and dual requirement",
+      "provision": "s. 15",
+      "pdf_page": 8,
+      "supporting_passage": "15. Sale by description.___Where there is a contract for the sale of goods by description, there is an implied condition that the goods shall correspond with the description ; and, if the sale is by sample as well as by description it is not sufficient that the bulk of the goods corresponds with the sample if the goods do not also correspond with the description.",
+      "pdf_page_cleaned_char_span": [
+        2378,
+        2746
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "cda1532bb6849487497ac78e21e783b9d29ed967cba56070cf27ed5706b95bfe",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            2378,
+            2746
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Retains the rule for a sale by sample as well as description.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-04",
+      "queue_position": "FL1",
+      "jurisdiction": "Federal",
+      "instrument": "Customs Act, 1969",
+      "instrument_type": "Act",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Customs Act, 1969 (Same as on the official website of FBR dated 30-06-2025).pdf",
+      "document_id": "efe38e705398a79b84cdaa2cdc1d50e5bb1a72a2ec2278f34f9c06bd9c36852d",
+      "pdf_sha256": "9e22264a08ff3b5817329433f88fb6559a9bdb289a77614e586dcc39a3d51fd8",
+      "instrument_pdf_pages": 279,
+      "identity_pdf_page": 23,
+      "printed_identity_anchor": "CUSTOMS ACT,1969",
+      "scope_pdf_page": 23,
+      "scope_basis": "whole of Pakistan",
+      "subject": "Customs",
+      "structure": "qualified",
+      "information_need_type": "refund deadline and trigger",
+      "provision": "s. 33(1)",
+      "pdf_page": 68,
+      "supporting_passage": "33. Refund to be claimed within 84[one year].- (1) No refund of any customs- duties or charges claimed to have been paid or over-paid through inadvertence, error or misconstruction shall be allowed, unless such claim is made within 84[one year] of the date of payment 91[.] 91,118[Omitted]",
+      "pdf_page_cleaned_char_span": [
+        2160,
+        2460
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "2d3b6238c3af22046453e1decc1d511509fdcbec6d3e333ca0a169ee7e4b524a",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            2160,
+            2460
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Retains the covered overpayment grounds, payment-date trigger and edition markers. Check the published edition and adjacent refund provisions.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-05",
+      "queue_position": "KS2",
+      "jurisdiction": "Khyber Pakhtunkhwa",
+      "instrument": "Khyber Pakhtunkhwa Maternity Benefits Act, 2013",
+      "instrument_type": "Act",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/The Khyber Pakhtunkhwa Maternity Benefits Act, 2013 [584].pdf",
+      "document_id": "4619612965d292bf4cfb0867661a108ccb0d0f7ccee14c4656c441c3583c8ce3",
+      "pdf_sha256": "ff80932e89a316758311d7c2d35afb0e2c0771a20d042a2c1aab34c8296d0498",
+      "instrument_pdf_pages": 9,
+      "identity_pdf_page": 2,
+      "printed_identity_anchor": "Khyber Pakhtunkhwa Maternity Benefits Act, 2013",
+      "scope_pdf_page": 2,
+      "scope_basis": "whole of the province of the Khyber Pakhtunkhwa",
+      "subject": "Maternity benefits",
+      "structure": "multiple clauses",
+      "information_need_type": "payment recipients, timing and nonrecovery",
+      "provision": "s. 6(1)-(2)",
+      "pdf_page": 6,
+      "supporting_passage": "6. Payment of maternity benefit in case of a woman’s death.---(1) If a woman entitled to maternity benefit under this Act dies on the day she is delivered of a child or during the period thereafter for which she is entitled to the maternity benefit, the employer's liability under sub-section (1) of section 4 shall not, by reason of her death, be discharged and he shall pay the amount of maternity benefit due to the person nominated by her under sub-section (1) of section 5 for the benefit of all her legal representatives, or, if she has made no such representatives nomination, to all her legal representatives. (2) If a woman dies during the period for which she is entitled to maternity benefit but before she is delivered of a child, the employer shall be liable only for the period up to and including the day of her death, provided that any sums already paid to her in excess of such liability under clause (i) of sub-section (3) of section 5 shall not be recoverable from her legal representative and any amount due at the woman's death shall be paid to the person nominated by her under sub-section (1) of section 5, for the benefit of all her legal representatives, or, if she has made no such nomination, to all her legal representatives.",
+      "pdf_page_cleaned_char_span": [
+        252,
+        1528
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "dfeee9fd38f4fd97764b6ade8ea708bfafb3f2f05867b5e8a735297e3e5c4dfc",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            252,
+            1528
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Includes the alternate recipients, death before or after delivery, and the nonrecovery proviso. Sections 4 and 5 remain cross-references.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-06",
+      "queue_position": "KS4",
+      "jurisdiction": "Khyber Pakhtunkhwa",
+      "instrument": "Khyber Pakhtunkhwa Regulation of Lady Health Workers Program and Employees (Regularization and Standardization) Act, 2014",
+      "instrument_type": "Act",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/The Khyber Pakhtunkhwa Regulation of Lady Health Workers Program and Employees (Regularization and Standardization) Act, 2014 [659].pdf",
+      "document_id": "98119ee67ca053fccb29dfb2bd95c9535b1f68f8e1da44ed32796c892fe47122",
+      "pdf_sha256": "a524ccb61ebbed92f348ad0337d05dd0efcc5a1d09d7cb7ae14a9c406f56f759",
+      "instrument_pdf_pages": 6,
+      "identity_pdf_page": 2,
+      "printed_identity_anchor": "Khyber Pakhtunkhwa Regulation of Lady Health Workers Program and Employees (Regularization and Standardization) Act, 2014",
+      "scope_pdf_page": 2,
+      "scope_basis": "It shall apply to all persons employed or to be employed in Lady Health Workers Program, in the Province of the Khyber Pakhtunkhwa.",
+      "subject": "Primary healthcare administration",
+      "structure": "multiple clauses",
+      "information_need_type": "program status, purpose and duration",
+      "provision": "s. 3(1)-(3)",
+      "pdf_page": 3,
+      "supporting_passage": "3. Status of Program.---(1) On commencement of this Act, the National Program for Family Planning and Primary Health Care, shall be deemed to be a Program of Government to be known as the Lady Health Workers Program. (2) The purpose of the Program shall be to provide preventive, curative, rehabilitative and promotive health care services to the catchment population in the Province. (3) The Program shall continue for such a period as Government may determine.",
+      "pdf_page_cleaned_char_span": [
+        1317,
+        1794
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "04879b107dc5bc7d1e19c4bbcb6fbf78ebf282fdb0bf55c4a7c0d700c162665f",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1317,
+            1794
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "All three clauses fit on one page. Provincial scope is evidenced by the provincial enactment and program purpose.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-07",
+      "queue_position": "KS6",
+      "jurisdiction": "Khyber Pakhtunkhwa",
+      "instrument": "Khyber Pakhtunkhwa Service Tribunals Act, 1974",
+      "instrument_type": "Act",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/The Khyber Pakhtunkhwa Service Tribunal Act, 1974 [1596].pdf",
+      "document_id": "0aa6d4acf5a69d09697810656172821c157d28716d37689a20797e514e18db3f",
+      "pdf_sha256": "8da349d343157b63098183aadbcd84159844df8bde29e37da3f2908a13c9f939",
+      "instrument_pdf_pages": 9,
+      "identity_pdf_page": 3,
+      "printed_identity_anchor": "THE KHYBER PAKHTUNKHWA SERVICE TRIBUNALS ACT 1974",
+      "scope_pdf_page": 3,
+      "scope_basis": "[Khyber Pakhtunkhwa Province]",
+      "subject": "Civil service adjudication",
+      "structure": "multiple clauses",
+      "information_need_type": "establishment and exclusive subject jurisdiction",
+      "provision": "s. 3(1)-(2)",
+      "pdf_page": 3,
+      "supporting_passage": "3. (1) The Governor may, by notification in the official Gazette, establish one or more Service Tribunals and, where there are established more than one Tribunal, the Governor shall specify in the notification the class or classes of civil servants in respect of whom or the territorial limits within which, each such Tribunal shall exercise jurisdiction under this Act. Tribunals. (2) A Tribunal shall have exclusive jurisdiction in respect of matter relating to the terms and conditions of service of civil servants, including disciplinary matters.",
+      "pdf_page_cleaned_char_span": [
+        602,
+        1171
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "0900a0cb018018d2d6a32160d3c0842785ef4a9f4f912b058c9985758496c588",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            602,
+            1171
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Preserves establishment, allocation among tribunals and exclusive jurisdiction. Check the interposed marginal heading in the original.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-08",
+      "queue_position": "KL1",
+      "jurisdiction": "Khyber Pakhtunkhwa",
+      "instrument": "Khyber Pakhtunkhwa Mines Safety Inspection and Regulation Act, 2019",
+      "instrument_type": "Act",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/KHYBER PAKHTUNKHWA MINES SAFETY INSPECTION AND REGULATION ACT, 2020 [1419].pdf",
+      "document_id": "712dd5e8dd1c836495ecfdc5a673a627a079daf5bd04bef325807e7e7fc41e0a",
+      "pdf_sha256": "9a1fcc1bb8c3282fa603f52a5dab3c686f0a14440007c43f7beb15de4bca2cd4",
+      "instrument_pdf_pages": 57,
+      "identity_pdf_page": 6,
+      "printed_identity_anchor": "KHYBER PAKHTUNKHWA MINES SAFETY INSPECTION AND REGULATION ACT, 2019",
+      "scope_pdf_page": 6,
+      "scope_basis": "whole of the Province of Khyber Pakhtunkhwa",
+      "subject": "Mine worker welfare",
+      "structure": "qualified",
+      "information_need_type": "facility threshold and responsible party",
+      "provision": "s. 24",
+      "pdf_page": 21,
+      "supporting_passage": "24. Canteens.--- At every mine wherein more than hundred persons are ordinarily employed, a canteen of such standard, as may be prescribed, shall be provided for the use of persons employed therein by the owner.",
+      "pdf_page_cleaned_char_span": [
+        2606,
+        2821
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "fd69b709eee7ff57471edad29d7a3660937a10dddb68a1a173bde58a97d0a206",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            2606,
+            2821
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Includes the employment threshold and prescribed standard. The printed short-title year is 2019 and the enactment number is V of 2020.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-09",
+      "queue_position": "PS2",
+      "jurisdiction": "Punjab",
+      "instrument": "Punjab Agricultural Development and Supplies Corporation Act, 1973",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/287.pdf",
+      "document_id": "a19ca7035a74286d55774428dbf579fd85edf2bd98b82d3b4f0a8870ef75ceb2",
+      "pdf_sha256": "629f35612a5d391cabc600e2c573c8c8590628d1363057e189d9e4c5e1719676",
+      "instrument_pdf_pages": 11,
+      "identity_pdf_page": 3,
+      "printed_identity_anchor": "Punjab Agricultural Development and Supplies Corporation Act, 1973",
+      "scope_pdf_page": 3,
+      "scope_basis": "whole of the Province of the Punjab",
+      "subject": "Public agricultural finance",
+      "structure": "qualified",
+      "information_need_type": "annual reporting and publication",
+      "provision": "s. 24",
+      "pdf_page": 10,
+      "supporting_passage": "24. Report to be furnished to Government.– The Corporation shall furnish to Government, as soon as possible, after the close of each financial year an audited statement in the prescribed form of its assets and liabilities of all undertakings and transactions as they stand at the close of that year, together with a profit and loss account for the year and a full report on the working of the Corporation during that year, and copies of the said statement, account and report shall be published in the official Gazette.",
+      "pdf_page_cleaned_char_span": [
+        577,
+        1101
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "fd9dbd104bf749faceb4369bfa21a6264189d42f6e32533b1bd8dd51f77c8bfd",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            577,
+            1101
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Preserves timing, all reporting components and publication in the official Gazette.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-10",
+      "queue_position": "PS4",
+      "jurisdiction": "Punjab",
+      "instrument": "Provincial Employees' Social Security Ordinance, 1965",
+      "instrument_type": "Ordinance",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/187.pdf",
+      "document_id": "253dbb5095f07b3cecf6268e98763647ba7352458cf0641e51772ed83bc1175d",
+      "pdf_sha256": "6b06dfdd177810e0967a22314845114aa1847bbf45032174db0513ff45d22695",
+      "instrument_pdf_pages": 28,
+      "identity_pdf_page": 5,
+      "printed_identity_anchor": "Social Security Ordinance",
+      "scope_pdf_page": 5,
+      "scope_basis": "whole of 5[the Punjab]",
+      "subject": "Social insurance",
+      "structure": "qualified",
+      "information_need_type": "benefit entitlement and rate-setting",
+      "provision": "s. 41(1)",
+      "pdf_page": 17,
+      "supporting_passage": "41. Disablement gratuity.– (1) A secured person who sustains minor disablement shall, subject to regulations, be entitled to a disablement gratuity at such rates for different degrees of disablement as may be fixed by Government by notification, in consultation with the Institution.",
+      "pdf_page_cleaned_char_span": [
+        2785,
+        3071
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "8af74543818af2a3bb018d0ae399d05841ac77e6c49b8d727cd01d93db641fca",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            2785,
+            3071
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Preserves minor disablement, regulations and the rate-setting consultation. Territorial extent and notified application are distinct.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-11",
+      "queue_position": "PS5",
+      "jurisdiction": "Punjab",
+      "instrument": "Punjab Specialized Medical Institutions Act 2025",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2954.pdf",
+      "document_id": "6910daf7b6dec00ebc628528b2ab00e7de7c0da1682f01c06062e0b031fadd8c",
+      "pdf_sha256": "0350e80773fb050a54bc42932844cec1b5050af48e84e8459f6825c821b0d9d5",
+      "instrument_pdf_pages": 11,
+      "identity_pdf_page": 2,
+      "printed_identity_anchor": "Punjab Specialized Medical Institutions Act 2025",
+      "scope_pdf_page": 2,
+      "scope_basis": "whole of Punjab",
+      "subject": "Medical teaching institutions",
+      "structure": "qualified",
+      "information_need_type": "designation and funding condition",
+      "provision": "s. 3(1)",
+      "pdf_page": 3,
+      "supporting_passage": "3. Specialized Medical Institution.- (1) The Government may, by a notification in the official Gazette, notify a medical college, a dental college or any other health related teaching institution or an affiliated teaching hospital, wholly or partially funded by the Government, as a Specialized Medical Institution for the purposes of the Act.",
+      "pdf_page_cleaned_char_span": [
+        270,
+        617
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "1d5933a8d545e0690b6cd60b5f299fca1625a8aa626d752bc5dc1721f3bf6a50",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            270,
+            617
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Includes the covered institution classes, funding condition and Gazette mechanism.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-12",
+      "queue_position": "PS7",
+      "jurisdiction": "Punjab",
+      "instrument": "Punjab Commission for Regularization of Irregular Housing Schemes Act 2021",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2809c.pdf",
+      "document_id": "f706d89ddee44c990fb69eddb9ee613126f004733229d43379db028506e1d953",
+      "pdf_sha256": "84ac22b5bcfde8a64b6757562c48127601ece0ca4dc2032a1c0e3e8d5ab5207d",
+      "instrument_pdf_pages": 10,
+      "identity_pdf_page": 2,
+      "printed_identity_anchor": "Punjab Commission for Regularization of Irregular Housing Schemes Act 2021",
+      "scope_pdf_page": 2,
+      "scope_basis": "whole of the Punjab",
+      "subject": "Housing administration",
+      "structure": "multiple clauses",
+      "information_need_type": "applicant eligibility and cutoff",
+      "provision": "s. 8(1)-(2)",
+      "pdf_page": 7,
+      "supporting_passage": "2[8. Submission of applications.– (1) A residents’ welfare association, or a person having ownership or interest in the housing scheme shall be eligible to submit an application to the Commission for regularization of an irregular housing scheme existing prior to the date of the commencement of this Act. (2) Notwithstanding the provisions of subsection (1), the following may also submit an application before the Commission for regularization of an irregular housing scheme existing prior to date of the commencement of this Act: (a) a resident/owner to whom a notice has been served in respect of any violation under any of the applicable laws; or (b) a person who is running an irregular housing scheme or a built-up area.]",
+      "pdf_page_cleaned_char_span": [
+        781,
+        1524
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "08dc41607a6651a45d09a19f9bdebe03ed59670ef791c7e6e0027652b578efd3",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            781,
+            1524
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Preserves the two additional applicant classes and cutoff. A superseded version follows in an editorial footnote and is excluded.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-13",
+      "queue_position": "PS9",
+      "jurisdiction": "Punjab",
+      "instrument": "Punjab Horse-Race Betting Tax Act, 1958",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/78.pdf",
+      "document_id": "84ea20e26a11edd2fd35acfbb0538088c33d851dd70b2c9a3cce4a19382eefbe",
+      "pdf_sha256": "56073273c8194b8e52fd0e0a43a26cabbc451dac892cd623b82cb54a024bc9f6",
+      "instrument_pdf_pages": 7,
+      "identity_pdf_page": 3,
+      "printed_identity_anchor": "Horse-Race Betting Tax Act, 1958",
+      "scope_pdf_page": 3,
+      "scope_basis": "6[the Punjab] except the Tribal Areas",
+      "subject": "Tax administration",
+      "structure": "single clause",
+      "information_need_type": "collector remuneration and discretion",
+      "provision": "s. 4-B",
+      "pdf_page": 4,
+      "supporting_passage": "6[4-B Payment to manager for collections of taxes, etc.– Government may pay to any manager, on such terms and conditions as may be specified by the Government, such sum of money or such percentage of the betting tax or the totalizator tax as it may fix, for collecting and depositing the betting tax and the totalizator tax.]",
+      "pdf_page_cleaned_char_span": [
+        2596,
+        2924
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "770aa5ffa6a4ea10190e73d9e911b24ff06f53eeb30e30a21bf443d646c553d4",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            2596,
+            2924
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Retains the payment alternatives, covered taxes and discretion over terms.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-14",
+      "queue_position": "PL2",
+      "jurisdiction": "Punjab",
+      "instrument": "Town Improvement Act, 1922",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/27.pdf",
+      "document_id": "0b9639fb2a97b47b4912d9b09425e9e2f0305d14a2def9b0a0d40486cc47b115",
+      "pdf_sha256": "1ed3eefdc4a1e79957ec88c3ff5f5da4d05a32aa4e7fa4417b48b5d9a06bac3c",
+      "instrument_pdf_pages": 43,
+      "identity_pdf_page": 5,
+      "printed_identity_anchor": "Town Improvement Act, 1922",
+      "scope_pdf_page": 5,
+      "scope_basis": "It extends to the whole of the 6[Province of the Punjab], except the Special Areas",
+      "subject": "Displacement and rehousing",
+      "structure": "qualified",
+      "information_need_type": "scheme trigger and permitted accommodation",
+      "provision": "s. 26",
+      "pdf_page": 12,
+      "supporting_passage": "26. Rehousing Scheme.– Whenever the Trust deems it necessary that accommodation should be provided for persons who are displaced by the execution of any scheme under this Act, or are likely to be displaced by the execution of any scheme, which it is intended to submit to the 9[Provincial Government] for sanction under this Act it may frame “a rehousing scheme” for the construction, maintenance and management of such and so many dwellings and shops as ought, in the opinion of the Trust, to be provided for such persons.",
+      "pdf_page_cleaned_char_span": [
+        1862,
+        2390
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "c73c644cba31fbaec4cff30b6600977c8b91bf2f7f063309ab653599c8a0d6bd",
+          "coverage": "partial",
+          "pdf_page_cleaned_char_span": [
+            1862,
+            1942
+          ]
+        },
+        {
+          "chunk_id": "410b438b88b33840c4e818d939dbe1fa0d93fb7ec07e7ed87b6e814f59d17e59",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1862,
+            2390
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Retains actual and prospective displacement and both forms of accommodation. Application may depend on notification under section 1(3). Distinct from regularizing an existing development.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-15",
+      "queue_position": "SS6",
+      "jurisdiction": "Sindh",
+      "instrument": "Partnership Act, 1932",
+      "instrument_type": "Act",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Partnership Act, 1932 (Amendments upto date).pdf",
+      "document_id": "a62fbdddb882ec2a2db383930704d8b58a2c04bceb0b5e6c655392a1f65f1e1b",
+      "pdf_sha256": "8da32e30f34e4b52a2e7c0165c893cd3aa6b75cd7dedcf31dfe1a46f04fad70b",
+      "instrument_pdf_pages": 40,
+      "identity_pdf_page": 29,
+      "printed_identity_anchor": "PARTNERSHIP ACT, 1932",
+      "scope_pdf_page": 29,
+      "scope_basis": "New Section added by Sindh Act No. XXXI of 2023",
+      "subject": "Business registration review",
+      "structure": "multiple clauses",
+      "information_need_type": "appeal authority, timeline and hearing exception",
+      "provision": "s. 75(1)-(4)",
+      "pdf_page": 29,
+      "supporting_passage": "15[“75. Appellate Authority. (1) The Secretary of the Industries and Commerce Department, Government of Sindh, shall be the Appellate Authority to hear the appeal(s) under this Act or rules made thereunder. (2) Subject to the provision of this Act, any person aggrieved by the order or action of the Registrar of the Firms, may file an appeal to the Appellate Authority, who may call for report from such quarters as he may deem fit for deciding the matter. (3) The Appellate Authority shall decide the matter within thirty days from the filing of appeal under sub-section (2). (4) The Appellate Authority shall not pass any order unless an opportunity of being heard has been afforded to the aggrieved person: Provided that in case the aggrieved person refuses or fails to appear before the Appellate Authority after three consecutive notices of hearing, the Appellate Authority may pass any order as he may deem fit.”]",
+      "pdf_page_cleaned_char_span": [
+        852,
+        1795
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "22b871c3bc65ae1d03425117ab83434d030ef55d5d39603e58b68f018b78cf0a",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            852,
+            1795
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "The express Sindh insertion establishes the scope of this section in the mixed compilation. Compare the inserted text and Gazette attribution.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-16",
+      "queue_position": "SS13",
+      "jurisdiction": "Sindh",
+      "instrument": "Sindh Civil Courts Ordinance, 1962",
+      "instrument_type": "Ordinance",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Civil Court Ordinance,1962 Final.pdf",
+      "document_id": "169d65370b65506327ca2adf9cd720a81777e3f1edc3292d400f9b5053c12419",
+      "pdf_sha256": "0e2311bf31c9953643873a93f8da4c3860bec3c14275f6af11f2397a7fecdca3",
+      "instrument_pdf_pages": 19,
+      "identity_pdf_page": 1,
+      "printed_identity_anchor": "Sindh Civil Courts Ordinance, 1962",
+      "scope_pdf_page": 7,
+      "scope_basis": "New Section 7-A Inserted by Sindh Civil Courts",
+      "subject": "Civil jurisdiction",
+      "structure": "qualified",
+      "information_need_type": "transition of pending proceedings",
+      "provision": "s. 7-A",
+      "pdf_page": 7,
+      "supporting_passage": "9[7-A. Transfer of suits and proceedings. All suits and proceedings pending in the High Court in original jurisdiction prior to the commencement of the Sindh Civil Courts (Amendment) Act, 2025, shall stand transferred to the Courts of the concerned District Judge.\"]",
+      "pdf_page_cleaned_char_span": [
+        1092,
+        1360
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "64f314f217092d912f6cd67d7c492b2973c2f331b5f6ec85628e4d556abd1b7f",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1092,
+            1360
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Selects the express Sindh insertion only. Check the transition date and amendment context on the rendered original.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-17",
+      "queue_position": "SL6",
+      "jurisdiction": "Sindh",
+      "instrument": "Stamp Act, 1899",
+      "instrument_type": "Act",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Stamp Act, 1899.pdf",
+      "document_id": "b9e37171b127950d717ef9ba043cd55f6891b2efe53bee26ccd0c4fc0875a677",
+      "pdf_sha256": "f0b49df111f035e31d2dacd75295d05f523a7dea4773ae28a8822242fb71f0fd",
+      "instrument_pdf_pages": 61,
+      "identity_pdf_page": 7,
+      "printed_identity_anchor": "THE STAMP ACT, 1899",
+      "scope_pdf_page": 7,
+      "scope_basis": "Word subs by Sindh Act No. XXVI of 2023 S. 3",
+      "subject": "Stamp duty",
+      "structure": "qualified",
+      "information_need_type": "definition of duly stamped electronic or paper instruments",
+      "provision": "s. 2(11)",
+      "pdf_page": 8,
+      "supporting_passage": "5[(11) “Duly stamped” means affixation of an adhesive or impressed stamp or e-stamp of not less than the requisite amount and that the stamp has been legally affixed, used or electronically generated,]",
+      "pdf_page_cleaned_char_span": [
+        1483,
+        1686
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "e55fa98e17b5e09bbc6709e751b2257ec82be8c1b51c32932d5f3d09637ec9a5",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1483,
+            1686
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "The locally substituted definition and printed amendment notes establish edition-specific scope. The extent line concatenates old and substituted words.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-18",
+      "queue_position": "SL7",
+      "jurisdiction": "Sindh",
+      "instrument": "Sindh Arms Rules, 2018",
+      "instrument_type": "Rules",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Arms Act,2013 with Rules, 2018 (Amendments upto date).pdf",
+      "document_id": "82c41187da50b2df8ee341467179bfd8d90170b004eb023fb8d71090a969ae16",
+      "pdf_sha256": "955bafe7da2770c1573d0818c166cd633f0aa18dabecac797ad29b8567463f95",
+      "instrument_pdf_pages": 42,
+      "identity_pdf_page": 26,
+      "printed_identity_anchor": "The Sindh Arms Rules, 2018",
+      "scope_pdf_page": 26,
+      "scope_basis": "the Government of Sindh is pleased to make the following Rules",
+      "subject": "Delegated authority",
+      "structure": "qualified",
+      "information_need_type": "orders to remove implementation difficulties",
+      "provision": "r. 32",
+      "pdf_page": 41,
+      "supporting_passage": "32. REMOVAL OF DIFFICULTIES- If any difficulty arises in giving effect to any provision of these rules the provincial government may make such order or direction, not inconsistent with the provisions of these rules / Act, as may appear to it to be necessary of the purpose of removing such difficulty.",
+      "pdf_page_cleaned_char_span": [
+        658,
+        962
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "65340377cc1c7c12a625fed39ed5a58d8e1313209345a3063bc6d73fd9007eba",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            658,
+            962
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Preserves the rulemaking consistency limit. Check the apparent grammatical error against the rendered notification.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-19",
+      "queue_position": "SX1",
+      "jurisdiction": "Sindh",
+      "instrument": "Sindh Incumbered Estates Act, 1896",
+      "instrument_type": "Act",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Sindh Incumbered Estates Act, 1896.pdf",
+      "document_id": "301d77cbf5c94ed868d9df35a8ac137e846c3002ee99f88f1447e24970bc9a58",
+      "pdf_sha256": "f0e644afb8cb6267828a1f2785b5a9588d00408e75b87c95dbee476c23678396",
+      "instrument_pdf_pages": 14,
+      "identity_pdf_page": 4,
+      "printed_identity_anchor": "THE SINDH INCUMBERED ESTATES ACT, 1896",
+      "scope_pdf_page": 4,
+      "scope_basis": "relief of jagirdars and zamindars in Sindh",
+      "subject": "Estate administration",
+      "structure": "single clause",
+      "information_need_type": "legal effect of payment receipt",
+      "provision": "s. 26",
+      "pdf_page": 12,
+      "supporting_passage": "26. Manager’s receipt to be a discharge. The manager's receipt for any moneys, rents or profits raised or received by him under this Act shall discharge the person paying the same therefrom and from being concerned to see to the application thereof.",
+      "pdf_page_cleaned_char_span": [
+        960,
+        1211
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "45c2bf4a64a2f44dfe2006890a4d40d06cb8cf067c0955443c75f72810e2db2f",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            960,
+            1211
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "The historical Sindh-specific enactment provides a full two-part discharge rule. Check its current applicability separately.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    },
+    {
+      "candidate_id": "B03-20",
+      "queue_position": "SX2",
+      "jurisdiction": "Sindh",
+      "instrument": "Sindh Revenue Jurisdiction Act, 1876",
+      "instrument_type": "Act",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Sindh Revenue Jurisdiction Act, 1876.pdf",
+      "document_id": "7bf58958e594f230f4198063cbed63962b453b86ee1f086964422c2cd480d5dc",
+      "pdf_sha256": "fe993fb54e8c777b890e8f2e879a38e590ca61de75a7486ea040a3e1f9beaf80",
+      "instrument_pdf_pages": 7,
+      "identity_pdf_page": 2,
+      "printed_identity_anchor": "THE SINDH REVENUE JURISDICTION ACT, 1876",
+      "scope_pdf_page": 2,
+      "scope_basis": "It extends to 10* * * Sindh and the 11[Karachi Division], but not so as to affect any of the provisions of Act XXIII of 1871",
+      "subject": "Revenue litigation",
+      "structure": "qualified",
+      "information_need_type": "appeal exhaustion prerequisite",
+      "provision": "s. 11",
+      "pdf_page": 6,
+      "supporting_passage": "11. Suits not to be entertained unless plaintiff has exhausted right of appeal.___ No Civil Court shall entertain any suit l[against the Government] on account of any act or omission of any Revenue-officer unless the plaintiff first proves that, previously to bringing his suit, he has presented all such appeals allowed by the law for the time being in force as, within the period of limitation allowed for bringing such suit, it was possible to present.",
+      "pdf_page_cleaned_char_span": [
+        1485,
+        1944
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "6ccae39e7a3cc03c6224609e966a6715dbf55962034cbea128c173b6d0d30df9",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1485,
+            1944
+          ]
+        },
+        {
+          "chunk_id": "26fb64f52d34c9ac46c14a522ac6e9c472a587e6bdfa8eab91dd11d708385149",
+          "coverage": "partial",
+          "pdf_page_cleaned_char_span": [
+            1783,
+            1944
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Retains the government-party, revenue-officer and time-limit qualifiers. Scope uses the historical wording in the printed edition.",
+      "independent_review": "Pending rendered original review and legal applicability review."
+    }
+  ],
+  "rejected": [
+    {
+      "queue_position": "FS1",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Cotton Ginning Control and Development (Repeal) Ordinance, 1977.pdf",
+      "document_id": "128505d49e7b793c6dfbe9098965881a3637586f2de0b6c38312ff61ec72aab2",
+      "pdf_sha256": "6871414350e0ddeaf81ae12f35e4d07bb33be63c0d35c6225b41455e4c497f90",
+      "reason": "Repeal instrument, with no suitable substantive provision."
+    },
+    {
+      "queue_position": "FS2",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Land Improvement Loans Act, 1883.pdf",
+      "document_id": "31c9eae2991250302ad2637b28cafae05bda1b5e70cd2cd2660f33d901f34086",
+      "pdf_sha256": "18573e15c5bc6ef9e10b01830d8d586ea2f5e5383657b5749d8ac3534a2ac6e9",
+      "reason": "Agricultural land finance overlaps earlier land-heavy selections."
+    },
+    {
+      "queue_position": "FS5",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Multi-unit Co-operative Societies Act, 1942.pdf",
+      "document_id": "e7c2c6ebbfcfc084cdd9023978d4f3cc71dca3c169eb0f899f18fa35bdf4230a",
+      "pdf_sha256": "98a873b7b904f8d313faccf33a4f09f951bbbac0f6017678209e305cbd47321c",
+      "reason": "Co-operative subject overlaps Batch 02."
+    },
+    {
+      "queue_position": "KS1",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/The West Pakistan Essential Services (Maintenance) Act, 1958 [1022].pdf",
+      "document_id": "3dbf7d4354eea74049141ea10cbf08b6a672d24f76c0653482af2ab7551cc1f1",
+      "pdf_sha256": "e503419c3dc9d55b9a4c5f44a51d10a9797cd8dd1be56891d7c867783fb0781c",
+      "reason": "West Pakistan scope needs separate provincial adaptation review."
+    },
+    {
+      "queue_position": "KS3",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/The Khyber Pakhtunkhwa Finance Act, 2017 [1363].pdf",
+      "document_id": "7a520bf35d2385a245543235874e624863e3f2089c3199bb11fcfad4fd66af7e",
+      "pdf_sha256": "187bf2d1c38da8c9b73186882910025241ee22828494a5538efbc0e84eb58c28",
+      "reason": "Omnibus finance amendments require version resolution."
+    },
+    {
+      "queue_position": "KS5",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/THE KHYBER PAKHTUNKHWA CHILD PROTECTION AND WELFARE ACT, 2010 [1265].pdf",
+      "document_id": "29d39a520e864f8bddf80b2689e5b2ba1a2400fb35b122dac227d30107b734eb",
+      "pdf_sha256": "2f93ac58da04592e42be2dcbef93a4ea9633e37e0ee621e4ebf185674ab2cc2c",
+      "reason": "Child protection overlaps earlier child-protection subjects."
+    },
+    {
+      "queue_position": "PS1",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/266.pdf",
+      "document_id": "5d3fb85d30b55497ef1540109906d5fff5a787152304aa3317ce82d8a2c17998",
+      "pdf_sha256": "9c32199df1677d4bc826d128ea3fe99fee521fdd1e0d1b05cb7f571ed1ccff14",
+      "reason": "One-page instrument provided lower evidence diversity."
+    },
+    {
+      "queue_position": "PS3",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2540.pdf",
+      "document_id": "4b76cb05be6273ef034e435397fff0fc872f70c15326d975e86070cefb43dc54",
+      "pdf_sha256": "172a922d3f71c4a548f74fa0867166a55f0aca679004c9c60d112e3ff8ccfcce",
+      "reason": "Omnibus or overlapping subject. A standalone provision offered cleaner scope and evidence."
+    },
+    {
+      "queue_position": "PS6",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/342.pdf",
+      "document_id": "e15416a34499cd3f8d0cd9109d68837f92ed29c56ef3b5c2267808defcc1e991",
+      "pdf_sha256": "cbfac0b8bd26f47cb84b858c79fbe7eaa354a0f86fcd6a42619df7ddcdf75410",
+      "reason": "Omnibus or overlapping subject. A standalone provision offered cleaner scope and evidence."
+    },
+    {
+      "queue_position": "PS8",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2611.pdf",
+      "document_id": "ca4d7a9f34721c51222c49dc827cada6d8714e01141fca27116526d01f2c4267",
+      "pdf_sha256": "589207e1d061b94171d8771d6b3d4d3855239acdc1e5338cd41ecfdc09746e9d",
+      "reason": "Omnibus or overlapping subject. A standalone provision offered cleaner scope and evidence."
+    },
+    {
+      "queue_position": "PL1",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/168a.pdf",
+      "document_id": "2bb1a4db03902ee616a23a37be67cb6f36a6f3c6183c8e6888ae877bd079a224",
+      "pdf_sha256": "ce2e8721e0ad55fb2e25a21b097a85c3827d9301abbdb8e2b58767a745e4c24c",
+      "reason": "Avoided overlapping factory and worker regulation after choosing mine welfare."
+    },
+    {
+      "queue_position": "SS1",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Muslim Family Laws Ordinance.1961 (Amendments upto date).pdf",
+      "document_id": "c4610d8fde1c15c51db6b72a74741d20d96281c53b7ca87390d0bcd0097b1174",
+      "pdf_sha256": "4fa39a60c1b3af86441687e544196ff4bbc3c120e24818fd450e466752934cf8",
+      "reason": "General family law with unresolved province-specific scope."
+    },
+    {
+      "queue_position": "SS2",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/SINDH CRIMINAL PROSECUTION SERVICE ACT,2009 AMENDMENT UPTO DATE-2025.pdf",
+      "document_id": "9e5f96d21dbc9893351603474dab852cc9359140746ab0adb90ecf2afd0e49aa",
+      "pdf_sha256": "55b921a70120407d031191a956c13a50c99b89b7e3e3a688e4916c5b37645b6c",
+      "reason": "Prosecution service overlaps a Stage 4 instrument family."
+    },
+    {
+      "queue_position": "SS3",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh_Child_Marriages_Restraint_Rules,_2016.pdf",
+      "document_id": "b3eb3b922f427c82c234e3f870c648f6f5528251c44c879c069ef57b190a4307",
+      "pdf_sha256": "6e0700e62e730257e9c0d0b5a595d81d33812f7d1be7b8ba736860e7471c8985",
+      "reason": "Companion rules overlap the Batch 01 child marriage family."
+    },
+    {
+      "queue_position": "SS4",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Mutual  Legal Assistance (Criminal Matters) Act, 2020 (Amendments upto date).pdf",
+      "document_id": "92c22562896403719428a6da26cabad1b2a44eff8f60fcaa9ef82bf9a707b99a",
+      "pdf_sha256": "cad98718bb118829695853345956d76bc665a92663aeaaa05f3f179f90bbc158",
+      "reason": "Federal mutual legal assistance Act in Sindh folder."
+    },
+    {
+      "queue_position": "SS5",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/THE TORTURE AND CUSTODIAL DEATH (PREVENTION AND PUNISHMENT) ACT, 2022.pdf",
+      "document_id": "25cb19feb0d12e552cf60d3c4d4cc0c429fb16150233c199753962c0492d6c8d",
+      "pdf_sha256": "a28b4a897c7dfa85e16bcbd8595173f0594c2e684ca21abbcc95f4c251e27a49",
+      "reason": "Federal custodial torture Act in Sindh folder."
+    },
+    {
+      "queue_position": "SS7",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Juvenile Justice System Act, 2018. (Amendments upto date).pdf",
+      "document_id": "4df7085895fec170c9d343f0d99e89209db8b7485443c8094af13bcca7c7caa8",
+      "pdf_sha256": "376506c1d74b86fcf83dce6fccbde4f07e50a2faacfbb80f4945de57553e0647",
+      "reason": "Federal juvenile justice Act in Sindh folder."
+    },
+    {
+      "queue_position": "SS8",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Anti_rape_act.pdf",
+      "document_id": "bd84ed2c4207c6cd66efb5f957803380826942b55f7f66ad028082bbbc8207da",
+      "pdf_sha256": "2ae0e8fe0446cfcf1b2dc0ff3fe3ccc28f6a2d72fddce01182ddb95b0be54f3e",
+      "reason": "Federal anti-rape instrument in Sindh folder."
+    },
+    {
+      "queue_position": "SS9",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Prevention of Smuggling of Migrants Act & Rules.pdf",
+      "document_id": "22643d4eb0c1a5fb51248a170255092ac9ba1981809e0ff88c935ed8ca811af6",
+      "pdf_sha256": "ab92ac94e1df3e66b7b88cf4ec684b78b40575252c98020c5fa89551add26980",
+      "reason": "Federal migrant smuggling compilation previously screened."
+    },
+    {
+      "queue_position": "SS10",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/ILLEGAL DISPOSSESSION ACT, 2005 .pdf",
+      "document_id": "fb5e4dc3c90c79c9d6a807859da8e7403b3ef4d7b84e5a29f95ec904e80ebb3c",
+      "pdf_sha256": "4575c1154acc904a4bcc99224535584806f2a62fc504abdb388069dff145fb11",
+      "reason": "Federal illegal dispossession instrument in Sindh folder."
+    },
+    {
+      "queue_position": "SS11",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/West Pakistan Family Court Rules,1965..pdf",
+      "document_id": "819761a3407d074b508a4d2d1f1054f116071325cf358c868eece23f36ce2569",
+      "pdf_sha256": "e24260c1cd8fb27394cb4670c8aa46c30e878f51dec42f5b782b3d6ff8abed6a",
+      "reason": "West Pakistan rules with unresolved province-specific application."
+    },
+    {
+      "queue_position": "SS12",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/General Clauses Act,1897.pdf",
+      "document_id": "6a64df45a6159ff034a7c2f93266134bb2771e827a37a5563f74263decd7c4ec",
+      "pdf_sha256": "d0f7f64f9132e0e3f638cbd53efdd952e7422b6a96c1f4e804efdfe1e52ec2de",
+      "reason": "General Clauses Act compilation does not establish Sindh scope."
+    },
+    {
+      "queue_position": "SS14",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Protection against Harassment of Women at the Workplace Act, 2010 (Amendments upto date).pdf",
+      "document_id": "0914bce7003581cf46ca47f172e5573737a7c83b13dc4734aa24b156b0e7b4cf",
+      "pdf_sha256": "8540eb4bcd1c187177d5ffb88b70bd212fc054276a2c0f8d0b2290a48b013d86",
+      "reason": "Federal base harassment legislation in a Sindh compilation."
+    },
+    {
+      "queue_position": "SL1",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/THE PAKISTAN PENAL CODE INDEX FINAL.pdf",
+      "document_id": "3e6aefc69dee71fb44b9878acacd2e7ef3eb29710a696be04e1542d223b3243a",
+      "pdf_sha256": "0e5089a252db0191655b4b60866340459243083d7dc7b71622c0194df35b4c8d",
+      "reason": "Federal penal code compilation."
+    },
+    {
+      "queue_position": "SL2",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Code of Criminal Procedure (Amendments upto date).pdf",
+      "document_id": "dc8cf0910ac4dd85d4bfcdfeaa411506bd067b055dfb418df2383a5f1df0b473",
+      "pdf_sha256": "375c591357f8d29d0cc2ede0725fc441d9f2256c11d3433197dc69a2da03ab9a",
+      "reason": "Multi-jurisdiction criminal procedure compilation."
+    },
+    {
+      "queue_position": "SL3",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/QANUN-E-SHAHADAT-ORDER1984-Amendment-up-to-date-2025.pdf",
+      "document_id": "c6cfe124461d01fd04f3181ab96e4f712511d2214f801ef9b4cd6ad5cd688ee9",
+      "pdf_sha256": "cb57b3726c62ea56fb163dd37814186009a0386d75e7dc13c035902cc806d4d5",
+      "reason": "Federal evidence order compilation."
+    },
+    {
+      "queue_position": "SL4",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/The Prevention of Electronic Crimes Act, Rules Final Index ( Upto date 2025).pdf",
+      "document_id": "4eb50a3b1ff94698ada6cc957c772fcfb7b995fc905f13baeb4997b2d5cd256e",
+      "pdf_sha256": "3427b841a03be34917ac8defc598f1a5108dd0be23b7456ec5ef9e3cc0bcad8f",
+      "reason": "Federal electronic crimes compilation, same family as SL9."
+    },
+    {
+      "queue_position": "SL5",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/ATA 1997 (Amendments upto date).pdf",
+      "document_id": "cc7b43f2ea68d724f63d8e857636603c40a32afc00f2f9e52cc8f64d5b8a23c1",
+      "pdf_sha256": "a9f8cfba600ed29f9f3ef8d2fa20cc60d3782125a6ac8bbcd9d7125f60af335d",
+      "reason": "Federal anti-terrorism compilation."
+    },
+    {
+      "queue_position": "SL8",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Control of Narcotic Substances Act, 1997 (Amendments upto date).pdf",
+      "document_id": "5a645a605c00ffaa7f2b4b79872287783e737f49160f229e6831973736b49ea2",
+      "pdf_sha256": "7e4241ab1d2ce2cdd909b049f0df831527b3c64e420e69dd7e1345cbcdd1f154",
+      "reason": "Federal narcotics compilation, related subject already represented in Batch 02."
+    },
+    {
+      "queue_position": "SL9",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Prevention of Electronic Crimes Act, Rules (Amendments upto date).pdf",
+      "document_id": "14dce533ff24f06618a5d2a9bfa4c464a5e62424d378639ece9a7e1559ca1087",
+      "pdf_sha256": "247a84a54e25fe8f5938b6f9e2cb0df9d6982ac4c8d971d4d2b4075db1940a26",
+      "reason": "Federal electronic crimes compilation, same family as SL4."
+    },
+    {
+      "queue_position": "SL10",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Anti-Money-Laundering-Act-2010-amended-upto24-Sep. 2020 Final.pdf",
+      "document_id": "d169945e6dd06a44cbc3a3df385fbaca51bea05df70ee3123254f7fbc0f9c507",
+      "pdf_sha256": "86e12494e20717f50c0fe5a06dfe9d94f0592c2195b04f3359c88fdaba0c5154",
+      "reason": "Federal anti-money-laundering instrument."
+    },
+    {
+      "queue_position": "SL11",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Trafficking.pdf",
+      "document_id": "142e826a13de69f157b746e95dc42cb903bc34dd1c6b59c3a866a19776621aa1",
+      "pdf_sha256": "a385e2028bdd53ec8d64d60629df1cf069e699a45b6721538944f7f392936d9e",
+      "reason": "Federal trafficking instrument."
+    },
+    {
+      "queue_position": "SX3",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Insolvancy (Karachi Division) Act,1909.pdf",
+      "document_id": "f0f71bcef3312694d73feb177419ca3b2488c48a1f79e8d9a739901689e8e95d",
+      "pdf_sha256": "6607a2139423e1458e11910d1b210ba95b31600790d1c5dc4f71c6f95fc5363d",
+      "reason": "Historical geographic remit offered less diversity alongside the two selected historical statutes."
+    },
+    {
+      "queue_position": "SX4",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Sind Textile Board Ordinance, 1949.pdf",
+      "document_id": "ef83dc0359fd43f93ea84699e3a5c4cb06236be181826106fba664a502d90e5c",
+      "pdf_sha256": "816b036b54cdcbd4c8a862b57715513f9d9ef5cf9a0f82e1de79a49eb7aafc18",
+      "reason": "Historical governance instrument with industrial board applicability requiring separate review."
+    }
+  ]
+}
