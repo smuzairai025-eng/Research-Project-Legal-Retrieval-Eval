@@ -1,0 +1,959 @@
+{
+  "batch": "02",
+  "split": "held_out_test_candidate_sources",
+  "seed": 20261130,
+  "frozen_sha256": {
+    "corpus_manifest.jsonl": "7db60cb193a566874908a6830059045273b224a11bd079203d0fff8904905ab7",
+    "pages.jsonl": "bae6754ed14f248b3085badd513f602a69c9da09caac171a7de661ad977fe39c",
+    "chunks.jsonl": "1eb2b38efd2e25839ab969c199792c673c5fc6ef87bef90f8cd4a6d43d9cfc2c"
+  },
+  "reviewed_prefix_sizes": {
+    "FS": 4,
+    "FL": 5,
+    "KS": 9,
+    "KL": 2,
+    "PS": 5,
+    "PL": 7,
+    "SS": 15,
+    "SL": 4
+  },
+  "prior_document_ids_excluded": 37,
+  "exclusion_inputs_sha256": {
+    "evaluation/stage7-batch01-candidates.json": "369dff7330097a21bfd7fc8ac38a7cb228cdcad2a9ed5988f87c335b8c98e6b3",
+    "data/processed/prototype-c-v1/corpus_manifest.jsonl": "f37164d194b25f6c9e78ebadc3d9236f3daf5fb186c1ea52fa00908af078cdbe"
+  },
+  "candidates": [
+    {
+      "candidate_id": "B02-01",
+      "queue_position": "FS3",
+      "jurisdiction": "Federal",
+      "instrument": "Pakistan Council of Research in Water Resources Act, 2007",
+      "instrument_type": "Act",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Pakistan Council of Research in Water Resources Act, 2007.pdf",
+      "pdf_sha256": "96465b57494b37b28fef72889d83455e11edff1f66b63f5fb25b2fef309dc9bf",
+      "document_id": "61462eb3df17267bfd0cf0ddea8b1ee2c98d9b7f3c0afbfe644cba607a5e3144",
+      "instrument_pdf_pages": 12,
+      "scope_pdf_page": 3,
+      "scope_basis": "It extends to the whole of Pakistan",
+      "subject": "Water research",
+      "structure": "single clause",
+      "information_need_type": "public programme function",
+      "provision": "§4(c)",
+      "pdf_page": 4,
+      "supporting_passage": "(c) initiate national water quality monitoring programme including urban and rural areas of Pakistan and develop technologies for providing safe drinking water to the public;",
+      "pdf_page_cleaned_char_span": [
+        1622,
+        1799
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "ed3434b3fd6b4fa0612b4c9025eff6c4f5cb5d3a6e4e0eea4540442a70e2f75f",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1622,
+            1799
+          ]
+        },
+        {
+          "chunk_id": "4bb4386973c896ed9d0095ec912df65ceaeb6069a45142381f2652ba8f812a6f",
+          "coverage": "partial",
+          "pdf_page_cleaned_char_span": [
+            1787,
+            1799
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "A complete enumerated function covering monitoring and safe-water technology.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-02",
+      "queue_position": "FS4",
+      "jurisdiction": "Federal",
+      "instrument": "Price Control and Prevention of Profiteering and Hoarding Act, 1977",
+      "instrument_type": "Act",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Price Control and Prevention of Profiteering and Hoarding Act, 1977.pdf",
+      "pdf_sha256": "e7d4cce0b1cb524f2ba430b5711b72d327c8f3a220849d558c2290ed232d8ffd",
+      "document_id": "c46a40e8377d070ae9b8816da579c2465368acfbbbac42001b393a501ae5315e",
+      "instrument_pdf_pages": 8,
+      "scope_pdf_page": 2,
+      "scope_basis": "It extends to the whole of Pakistan",
+      "subject": "Price regulation",
+      "structure": "qualified",
+      "information_need_type": "setting and applying price ceilings",
+      "provision": "§6(1)–(2)",
+      "pdf_page": 4,
+      "supporting_passage": "6. Fixation of prices.—(1) Subject to such general or special orders as may be made by the Federal Government under section 3, the Controller- General may, by notification in the official Gazette, fix specific maximum prices of essential commodities and different prices may be fixed for different localities or for different classes or categories of any essential commodities. (2) No person shall sell or re-sell any essential commodity at a price higher than the maximum price so fixed.",
+      "pdf_page_cleaned_char_span": [
+        802,
+        1331
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "458f45b776dff78766eb35c3318bbe716c579001f9634924f3bcb0b3f6ed6605",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            802,
+            1331
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Retains the Controller-General’s authority, governing orders, price variation and sale restriction. Scope is the printed extent clause.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-03",
+      "queue_position": "FL4",
+      "jurisdiction": "Federal",
+      "instrument": "Insurance Ordinance, 2000",
+      "instrument_type": "Ordinance",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Insurance Ordinance, 2000.pdf",
+      "pdf_sha256": "1da4f214fbc25c160c383048cc15269bf7979f952b94593e3ec3567b186eb5fa",
+      "document_id": "cc441a1b1155019ea83db62aad4c72d58872235cf13e55f16c4a6033deabfdf6",
+      "instrument_pdf_pages": 109,
+      "scope_pdf_page": 7,
+      "scope_basis": "It extends to the whole of Pakistan",
+      "subject": "Insurance",
+      "structure": "single clause",
+      "information_need_type": "defined role and purpose",
+      "provision": "§2(lxiii)",
+      "pdf_page": 13,
+      "supporting_passage": "(lxiii) “surveyor” means a person (by whatever name called) who examines the goods, property or any interests insured under a contract of non-life insurance to express an independent opinion as to the cause, extent, location and amount of any loss incurred or claimed to be incurred under that contract;",
+      "pdf_page_cleaned_char_span": [
+        1292,
+        1599
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "a1a2590017f45edcc22b72bff8459c56524784df7c7a53445fc1cee4f4b55312",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1292,
+            1599
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "A complete role definition confined to non-life insurance, including the extent of the opinion.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-04",
+      "queue_position": "FL5",
+      "jurisdiction": "Federal",
+      "instrument": "Elections Act, 2017",
+      "instrument_type": "Act",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Elections Act, 2017.pdf",
+      "pdf_sha256": "2f11afed93af23d201ae7c60fb6e6742f95d5ac0142e3e844c01eb6a2e34d699",
+      "document_id": "63cb9c31fe5331706a82491b78bbcf35f3cf3cd468c63b6c1677a5266b9ebae6",
+      "instrument_pdf_pages": 122,
+      "scope_pdf_page": 12,
+      "scope_basis": "It extends to the whole of Pakistan",
+      "subject": "Electoral administration",
+      "structure": "qualified",
+      "information_need_type": "trigger, reporting interval and correction duty",
+      "provision": "§43",
+      "pdf_page": 31,
+      "supporting_passage": "43. Information regarding deaths.— On the direction of the Commission, the person in charge of any register of births and deaths in a local government or other authority shall submit relevant information regarding deceased persons from that register on prescribed form to the Registration Officer concerned on quarterly basis, who shall make necessary corrections in the electoral rolls accordingly.",
+      "pdf_page_cleaned_char_span": [
+        709,
+        1112
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "81edade7900100ba81ac77aca5cc8b3c7f3d5bc04dcf303d20f6b30d82e9f736",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            709,
+            1112
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "An administrative reporting provision with its trigger, quarterly interval, recipient, and follow-on duty.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-05",
+      "queue_position": "KS1",
+      "jurisdiction": "Khyber Pakhtunkhwa",
+      "instrument": "Salinity Control and Reclamation of Land Act, 1988",
+      "instrument_type": "Act",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/Salinity Control And Reclamation Of Land Act, 1988 [1177].pdf",
+      "pdf_sha256": "fcaa3590a8450e37ff8795f6407194e9167a4a3daaf092522f56c8d0006828c3",
+      "document_id": "8e76dfffd4705aca681f3ef27e71d7e1f99ca86962bc7527309788fedab261a9",
+      "instrument_pdf_pages": 6,
+      "scope_pdf_page": 2,
+      "scope_basis": "Province of the Khyber Pakhtunkhwa",
+      "subject": "Land drainage",
+      "structure": "qualified",
+      "information_need_type": "compensation eligibility and valuation",
+      "provision": "§7",
+      "pdf_page": 4,
+      "supporting_passage": "7. If any damage is caused to trees, orchards, crops or temporary or permanent structures, already standing on the land comprised in a scheme on the date of notification under sub-section (2) of section 4, during the course of implementation, or, as the case may be, maintenance of the scheme, the owner shall be entitled to the compensation at the market rate to be assessed by the Collector of the District as if the same were proceedings under the Land Acquisition Act, 1894.",
+      "pdf_page_cleaned_char_span": [
+        2203,
+        2687
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "a6ae7ce85fa2c43afef48f89562fd86daf961b015c2a9c77bbaf2a7afbeb4d82",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            2203,
+            2687
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Preserves the notification-date condition, covered damage, valuation and decision maker.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-06",
+      "queue_position": "KS6",
+      "jurisdiction": "Khyber Pakhtunkhwa",
+      "instrument": "Khyber Pakhtunkhwa Injured Persons and Emergency (Medical Aid) Act, 2014",
+      "instrument_type": "Act",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/The Khyber Pakhtunkhwa Injured Persons and Emergency (Medical Aid) Act, 2014 [666].pdf",
+      "pdf_sha256": "13cc1e2b202c536b8de37f73de3ec91cf878014c20ac8ab6125407d74dea42e4",
+      "document_id": "ecf14eb24012036d79227228122e6347e890099f37ac391930b7336482350c1a",
+      "instrument_pdf_pages": 5,
+      "scope_pdf_page": 2,
+      "scope_basis": "It extends to the whole of the Province of the Khyber Pakhtunkhwa",
+      "subject": "Emergency-care administration",
+      "structure": "qualified",
+      "information_need_type": "consent rule and proviso",
+      "provision": "§5",
+      "pdf_page": 3,
+      "supporting_passage": "5. Consent of relatives not required in certain cases.---Where an injured person requires emergency treatment or operation, the doctor treating or operating the injured person need not wait for the consent of the relatives of the injured person: Provided that if the relatives of the injured person are present at the time of emergency such treatment or operation may be carried out with the consent of such relatives.",
+      "pdf_page_cleaned_char_span": [
+        681,
+        1106
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "ca7d485f555603fc40d015be6a3c03a00f1261138c39e96ad215e93a7a4a9932",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            681,
+            1106
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Retains both the emergency-treatment rule and the proviso for relatives who are present.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-07",
+      "queue_position": "KS9",
+      "jurisdiction": "Khyber Pakhtunkhwa",
+      "instrument": "Khyber Pakhtunkhwa Enforcement of Women's Property Rights Act, 2019",
+      "instrument_type": "Act",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/Khyber Pakhtunkhwa Enforcement of Women_s Property Rights Act 2019 [1420].pdf",
+      "pdf_sha256": "5ff04daf60e1c973e752509fd281e6c89de9fabf711401021cd878d55ec8d448",
+      "document_id": "93814404cbe5d38d64440dda34b20373088777a4cae53c33821b8f25123797a1",
+      "instrument_pdf_pages": 5,
+      "scope_pdf_page": 2,
+      "scope_basis": "It shall extend to the whole of the Province of the Khyber Pakhtunkhwa",
+      "subject": "Property-rights remedies",
+      "structure": "qualified",
+      "information_need_type": "discretionary compensation and measure",
+      "provision": "§9",
+      "pdf_page": 5,
+      "supporting_passage": "9. Loss of rent.--- On culmination of proceedings under section 5, the Ombudsperson may also direct the complainant to be paid by the person depriving the said complainant of the use of the property, the amount equivalent to the rent that the property would fetch at the prevalent market rate, for the duration for which the complainant was deprived of the use of such property.",
+      "pdf_page_cleaned_char_span": [
+        820,
+        1203
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "52a5b6cd58a4329de6076894827f813aed4ce6a06f5f35be72343a0afb2a2289",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            820,
+            1203
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Provides the trigger, responsible party, market-rent measure and duration.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-08",
+      "queue_position": "KL2",
+      "jurisdiction": "Khyber Pakhtunkhwa",
+      "instrument": "Forest Ordinance, 2002",
+      "instrument_type": "Ordinance",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/FOREST ORDINANCE, 2002 [1480].pdf",
+      "pdf_sha256": "2530122416aa8e524cc3352f85c205440dc384bbdb09d283f5fd615a78c4f5cf",
+      "document_id": "31e2de0970ad1088e3bfadf9b8f437d8c8b4c00b62478be8b85c14aa0c852a86",
+      "instrument_pdf_pages": 82,
+      "scope_pdf_page": 7,
+      "scope_basis": "Province of the Khyber Pakhtunkhwa",
+      "subject": "Forestry",
+      "structure": "qualified",
+      "information_need_type": "publication and language duty",
+      "provision": "§21",
+      "pdf_page": 22,
+      "supporting_passage": "21. Publication of translation of notification in neighbourhood of forest.---The Board shall, before the date fixed by notification issued under section 20, cause a translation thereof into the local vernacular to be published in every town and village in the neighbourhood of the forest.",
+      "pdf_page_cleaned_char_span": [
+        1738,
+        2030
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "539b375ab6d3a335f297a6fa329d382327fe15e47b2cb5caad16f76df47ba6dd",
+          "coverage": "partial",
+          "pdf_page_cleaned_char_span": [
+            1738,
+            1917
+          ]
+        },
+        {
+          "chunk_id": "f71b2f3e4a51191d96ea168bcd5e8c31338c60b12a72dbe1a2875b336edd1397",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1738,
+            2030
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Retains who publishes, the language, locality and timing relative to the reserved-forest notification.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-09",
+      "queue_position": "PS3",
+      "jurisdiction": "Punjab",
+      "instrument": "Punjab Mineral Development Corporation Act, 1975",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/311.pdf",
+      "pdf_sha256": "f65c4176f30461a84c9738ce0fcd02a5c2bc76488510ae07448695fb077463c1",
+      "document_id": "48084e45a4a432a0eeb9d5a3c33f6c1ffdf796cf6b578267ffa50c23e9e9f14b",
+      "instrument_pdf_pages": 10,
+      "scope_pdf_page": 3,
+      "scope_basis": "It extends to the whole of the Province of the Punjab",
+      "subject": "Mineral development",
+      "structure": "qualified",
+      "information_need_type": "application and exclusions",
+      "provision": "§1(4)",
+      "pdf_page": 3,
+      "supporting_passage": "(4) It shall apply to all minerals, except mineral oil, natural gas and mineral resources necessary for the generation of nuclear energy.",
+      "pdf_page_cleaned_char_span": [
+        627,
+        765
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "e53cd98d20c9bd54f01fccc04898a86a0ea50fffba4fb24dec9c8e75dc3846fe",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            627,
+            765
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "The application clause states all three resource exclusions together.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-10",
+      "queue_position": "PS4",
+      "jurisdiction": "Punjab",
+      "instrument": "Punjab Sound Systems (Regulation) Act 2015",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2601.pdf",
+      "pdf_sha256": "bfbd3f1fcd0bbfda82f57717d39b71323682a7a2ca986478f9d89abb87d1c8a7",
+      "document_id": "6b623ae737d5abe1efb98b7cfd492f45cdb8b206b5bb4162a507f579ee4c10a2",
+      "instrument_pdf_pages": 5,
+      "scope_pdf_page": 3,
+      "scope_basis": "It shall extend to the whole of the Punjab",
+      "subject": "Noise regulation",
+      "structure": "multiple clauses",
+      "information_need_type": "compounding conditions and disqualification",
+      "provision": "§9(1)–(2)",
+      "pdf_page": 5,
+      "supporting_passage": "9. Compounding of offence.– (1) Subject to subsection (2), the Government or an officer of the Government specifically authorized in this behalf may, at any stage, compound an offence under this Act subject to the deposit of administrative penalty which shall not be less than twenty five thousand rupees. (2) The offence under the Act shall not be compoundable if the accused had been previously convicted under the Act or his previous offence had been compounded by the Government or the officer authorized by the Government.",
+      "pdf_page_cleaned_char_span": [
+        256,
+        792
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "f24722976f7757d66ff86cb6e25312991b5dd5fb6aba41c278db6376a6d66192",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            256,
+            792
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Keeps both the authorized compounding mechanism and the bar after specified prior outcomes.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-11",
+      "queue_position": "PS5",
+      "jurisdiction": "Punjab",
+      "instrument": "Punjab Council of the Arts Act, 1975",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/306.pdf",
+      "pdf_sha256": "1a0fc2d2c22519947bbb1b286db008d42b76e20a52e9c7da00710059399de8cd",
+      "document_id": "0b091e116ad467553a5d1e77b4689567d3eab3daa835fa0d27265b5253c008cb",
+      "instrument_pdf_pages": 6,
+      "scope_pdf_page": 3,
+      "scope_basis": "It extends to the whole of the Punjab",
+      "subject": "Cultural governance",
+      "structure": "multiple clauses",
+      "information_need_type": "committee composition and nomination",
+      "provision": "§5(a)–(f)",
+      "pdf_page": 4,
+      "supporting_passage": "5. Executive Committee.– The Council shall have an Executive Committee consisting of the following members:- (a) Secretary to Government, Information, Culture and Tourism Department: Chairman; (b) Director, Public Relations, Government of the Punjab: Vice-Chairman; (c) four eminent artists and scholars to be nominated by the Chairman from amongst the members of the Board; (d) two members of the Punjab Provincial Assembly to be nominated by the Chairman from amongst the members of the Board; (e) Secretary to Government, Finance Department or his nominee; and (f) Executive Director of the Council: Member-Secretary.",
+      "pdf_page_cleaned_char_span": [
+        1450,
+        2092
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "fcf6dd90fcef07a2386418b9a0922da33dc33a92ed9e7215232225d19b7cf423",
+          "coverage": "partial",
+          "pdf_page_cleaned_char_span": [
+            1450,
+            1963
+          ]
+        },
+        {
+          "chunk_id": "cde8fd6a450bd73d42ea0c2d9b319afad97d4a4fd4d708bfdd30c87e284a5f36",
+          "coverage": "partial",
+          "pdf_page_cleaned_char_span": [
+            1813,
+            2092
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": false,
+      "selection_reason": "A complete list of roles and nomination conditions. Two frozen chunks are needed to cover it.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-12",
+      "queue_position": "PL1",
+      "jurisdiction": "Punjab",
+      "instrument": "Co-operative Societies Act, 1925",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/32.pdf",
+      "pdf_sha256": "c1cb5bda414f94c9b2655f90446caf689013e80fb1d3e698423f5d17217a33f5",
+      "document_id": "9e7740928f25b427827c15e1bfdd3f16c027667f56bbb6663d1a25981c09e2cd",
+      "instrument_pdf_pages": 49,
+      "scope_pdf_page": 5,
+      "scope_basis": "This Act shall extend to whole of the Punjab",
+      "subject": "Co-operative registration",
+      "structure": "qualified",
+      "information_need_type": "evidentiary effect and exception",
+      "provision": "§11",
+      "pdf_page": 10,
+      "supporting_passage": "11. Evidence of registration.– A certificate of registration signed by the Registrar shall be conclusive evidence that the society therein mentioned is duly registered unless it is proved that the registration of the society has been cancelled.",
+      "pdf_page_cleaned_char_span": [
+        1941,
+        2187
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "8ee4e3ba313ad590eb2fd99c0a45022181ac87c0379984356a44bcec79f7598a",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1941,
+            2187
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "The Punjab-adapted text gives the signed certificate’s effect and the cancellation exception.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-13",
+      "queue_position": "PL3",
+      "jurisdiction": "Punjab",
+      "instrument": "Punjab Local Government Act 2025",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2988.pdf",
+      "pdf_sha256": "ee6639b73725f64b779cfdefaba655fa9c008a4311fe64ae1816777076061478",
+      "document_id": "ee2edc6e2fa27480f94d14aadb5292b67890bcfbc3a10b05ed20462f21345eb0",
+      "instrument_pdf_pages": 101,
+      "scope_pdf_page": 8,
+      "scope_basis": "It is hereby enacted by Provincial Assembly of the Punjab",
+      "subject": "Municipal infrastructure",
+      "structure": "single clause",
+      "information_need_type": "public records duty",
+      "provision": "§159",
+      "pdf_page": 63,
+      "supporting_passage": "159. Local government to maintain public service infrastructure maps.– The local government shall prepare and maintain detailed maps of the infrastructure relating to public services provided by it under the Act or any other law for the time being in force.",
+      "pdf_page_cleaned_char_span": [
+        1419,
+        1679
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "8d7b7b513e023b10e49d1e080fc1b75544d78beb2c0e9dcb547e8b3d7c33272d",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            1419,
+            1679
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "A complete records duty covering infrastructure for services provided under the Act or other law.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-14",
+      "queue_position": "PL7",
+      "jurisdiction": "Punjab",
+      "instrument": "Punjab Tenancy Act, 1887",
+      "instrument_type": "Act",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/11.pdf",
+      "pdf_sha256": "54122d69b83a5518f48ac2fc192db829395af071a16e022995198bbd6f8fb527",
+      "document_id": "0f8516c5a89b409de391ff1636b1f4b481608ba234a1edea74a1d4cd88455e3c",
+      "instrument_pdf_pages": 48,
+      "scope_pdf_page": 7,
+      "scope_basis": "It extends to the whole of the Punjab",
+      "subject": "Agricultural tenure",
+      "structure": "qualified",
+      "information_need_type": "joint ownership limitation and custom exception",
+      "provision": "§10",
+      "pdf_page": 11,
+      "supporting_passage": "10. Right of occupancy not to be acquired by joint owner in land held in joint ownership.– In the absence of a custom to the contrary, no one of several joint owners of land shall acquire a right of occupancy under this Chapter in land jointly owned by them.",
+      "pdf_page_cleaned_char_span": [
+        585,
+        845
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "0c0749bb5d38c87736815ddc59109045e8070532373979515bd03d81adecdf0b",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            585,
+            845
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Preserves the custom exception and the joint-ownership limitation; distinct from urban rent procedure in Batch 01.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-15",
+      "queue_position": "SS2",
+      "jurisdiction": "Sindh",
+      "instrument": "Sindh Building Control Ordinance, 1979",
+      "instrument_type": "Ordinance",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sind Building Control Ordinance, 1979 (Amendments upto date).pdf",
+      "pdf_sha256": "04b258d6d3011862633121da90e9e6302806fb156542fc286779db9905bbf7c2",
+      "document_id": "147177b6ea4756f3c36008c7afd2d96576a5f9b45e3cfb563e121925b5be463e",
+      "instrument_pdf_pages": 21,
+      "scope_pdf_page": 4,
+      "scope_basis": "The following Ordinance by the governor of Sindh",
+      "subject": "Building regulation",
+      "structure": "single clause",
+      "information_need_type": "completion reporting and deadline",
+      "provision": "§7-E(1)",
+      "pdf_page": 12,
+      "supporting_passage": "7-E. Completion of buildings, etc. (1) Every person who has erected or re-erected a building shall, within thirty days of the completion of the building, report such completion to the Authority.",
+      "pdf_page_cleaned_char_span": [
+        797,
+        993
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "763380cb15cb4c107e1808b2dfd01270fa481363a34eb4e850909a7235929435",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            797,
+            993
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "A complete reporting duty and deadline. OCR defects elsewhere in this compilation warrant checking the rendered original.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-16",
+      "queue_position": "SS3",
+      "jurisdiction": "Sindh",
+      "instrument": "Sindh Enquiries and Anti-Corruption Rules, 1993",
+      "instrument_type": "Rules",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Enquiries Act and AntiCorruption Rules, 1993. (Amendments upto date).pdf",
+      "pdf_sha256": "b662b8fc5ee8c36cdb631a254270cc410b1459dab319a1e08d47b38785f103da",
+      "document_id": "44cc700ccd01d05916ade0eb6a44f2dfa682f6d74819e013b18ef484a5c53b60",
+      "instrument_pdf_pages": 21,
+      "scope_pdf_page": 12,
+      "scope_basis": "the Government of Sindh are pleased to make the following rules",
+      "subject": "Public integrity administration",
+      "structure": "multiple clauses",
+      "information_need_type": "enumeration of committee tiers",
+      "provision": "Rule 3(2)",
+      "pdf_page": 13,
+      "supporting_passage": "(2) There shall be the following Committees - (a) Provincial Anti-Corruption Committee abbreviated as (ACC-I). (b) Divisional Anti-Corruption Committee abbreviated as (ACC-II). (c) District Anti-Corruption Committee abbreviated as (ACC-III).",
+      "pdf_page_cleaned_char_span": [
+        929,
+        1176
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "a45e9ed8282921a911b4af54650895030d2fd3948525b8b3d5d4a18ff4a95aa4",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            929,
+            1176
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "All three named tiers and abbreviations are included; the Gazette rule-making notice establishes the instrument.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-17",
+      "queue_position": "SS6",
+      "jurisdiction": "Sindh",
+      "instrument": "Sindh Control of Narcotic Substances Act, 2024",
+      "instrument_type": "Act",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/THE SINDH CONTROL OF NARCOTIC SUBSTANCES ACT, 2024..pdf",
+      "pdf_sha256": "11cd6d795124e66ab1c1fb617e0c5fb085376dc98283ce7734c89d7d09bd57d5",
+      "document_id": "d791c12de21adb0e313a51d76290c7f495d498bd46e566a65e16ef01824cd0ae",
+      "instrument_pdf_pages": 33,
+      "scope_pdf_page": 1,
+      "scope_basis": "It shall extend to the whole of the Province of Sindh",
+      "subject": "Administrative validity",
+      "structure": "qualified",
+      "information_need_type": "effect of a description error",
+      "provision": "§38",
+      "pdf_page": 22,
+      "supporting_passage": "38. No notice issued, or order passed, under this Act shall be invalid due to the reason of any error in the description of the person or assets specified therein if such persons or assets are otherwise identifiable from the description specified in such notice or order. Notice or order not to be invalid for error in description.",
+      "pdf_page_cleaned_char_span": [
+        826,
+        1172
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "97351688d08b52be089678f5cc320f5651785ef95e2f739233c5d5343179c946",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            826,
+            1172
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "A complete procedural rule on when identification preserves the validity of an order or notice.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-18",
+      "queue_position": "SS10",
+      "jurisdiction": "Sindh",
+      "instrument": "Domestic Violence (Prevention and Protection) Rules 2016",
+      "instrument_type": "Rules",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Domestic Violence (Prevention and Protection) Act, 2013 & Rules, 2016 (Amendments upto date).pdf",
+      "pdf_sha256": "3508985c427e2fa5ef87cea1995fac11e28edd531d7bd9cb1a611af294fd0a3f",
+      "document_id": "d86ea333462f70598cb4debdd2f137b1c1bc535b920c34ae7b68c3709ea858af",
+      "instrument_pdf_pages": 35,
+      "scope_pdf_page": 19,
+      "scope_basis": "the Government of Sindh is pleased to make the following",
+      "subject": "Protective services",
+      "structure": "multiple clauses",
+      "information_need_type": "shelter request, exception and confidentiality",
+      "provision": "Rule 39(1)–(3)",
+      "pdf_page": 34,
+      "supporting_passage": "39. Shelter to the aggrieved person. - (1) On a request being made by the aggrieved person, the Protection Officer or a service provider may make a request to the person in charge of a shelter home in writing. (2) When a Protection Officer makes a request referred to in sub-section (1), it shall be accompanied by a copy of the domestic incident report registered by the Protection Officer Provided that shelter home shall not refuse shelter to an aggrieved person under the Act, for her not having lodged a domestic incident report, prior to the making of request for shelter in the shelter home. (3) If the aggrieved person so desires, the shelter home shall not disclose the Identity of the aggrieved person in the shelter home or communicate the same to the person complained against.",
+      "pdf_page_cleaned_char_span": [
+        0,
+        810
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "957e9085c3f99d871ae6eb37c13ddbe52dfe9af33f962069ac83b0a36567a195",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            0,
+            810
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Includes the request route, incident-report proviso and confidentiality clause. The adjacent medical-facility rule is outside the excerpt.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-19",
+      "queue_position": "SS15",
+      "jurisdiction": "Sindh",
+      "instrument": "Sindh Witness Protection Act, 2013",
+      "instrument_type": "Act",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh Witness Protection Act, 2013 (Amendments upto date).pdf",
+      "pdf_sha256": "9c6c18db7be036cc00a2cd8e56efc6a278467a49151b05fd07cd05c898e643fb",
+      "document_id": "ab8cf0a59cf727feb8ac42e39653469f680cb781901a6a04953ed685ed51121a",
+      "instrument_pdf_pages": 19,
+      "scope_pdf_page": 4,
+      "scope_basis": "published as an Act of the Legislature of Sindh",
+      "subject": "Witness-protection review",
+      "structure": "multiple clauses",
+      "information_need_type": "appeal forum and two time triggers",
+      "provision": "§17(1)–(2)",
+      "pdf_page": 12,
+      "supporting_passage": "17. Appeal. (1) Any person who is aggrieved by an order passed under section 16 above, may appeal against such order to the High Court within thirty days from the receipt of such order. (2) The High Court shall decide the appeal as expeditiously as possible and preferably within thirty days from the date of service of notice on respondent.",
+      "pdf_page_cleaned_char_span": [
+        588,
+        933
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "7aba4b741d9c21aad52cdcae94300053dbd04b9d9b67576d54646380abbe5cf9",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            588,
+            933
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Keeps the filing deadline and the separately qualified court decision period.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    },
+    {
+      "candidate_id": "B02-20",
+      "queue_position": "SL4",
+      "jurisdiction": "Sindh",
+      "instrument": "Registration Act, 1908",
+      "instrument_type": "Act",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh_Registration_Act.pdf",
+      "pdf_sha256": "dff8a35b4b9234cc6c159161293df436d23b7a28f060ef8f1ad81c4244135547",
+      "document_id": "164eec973e7364fac6cae94f3687643145a5a2e19685107418219da8c40fc8f2",
+      "instrument_pdf_pages": 41,
+      "scope_pdf_page": 7,
+      "scope_basis": "It extends to the whole of 1[Sindh] except",
+      "subject": "Document registration",
+      "structure": "multiple clauses",
+      "information_need_type": "publication channels and languages",
+      "provision": "§79",
+      "pdf_page": 37,
+      "supporting_passage": "79. Publication of fees: A table of the fees so payable shall be published in the official Gazette, and a copy thereof in English and the vernacular language of the district shall be exposed to public view in every registration office.",
+      "pdf_page_cleaned_char_span": [
+        106,
+        343
+      ],
+      "possible_evidence_chunks": [
+        {
+          "chunk_id": "3b0715c9af05c74622fd50c54e77710947460ea30ac30807bbf9d9df448df8ab",
+          "coverage": "full",
+          "pdf_page_cleaned_char_span": [
+            106,
+            343
+          ]
+        }
+      ],
+      "single_chunk_contains_full_excerpt": true,
+      "selection_reason": "Uses the Sindh-adapted text and preserves Gazette publication and the two-language office display.",
+      "independent_review": "pending; compare with rendered Drive PDF"
+    }
+  ],
+  "rejected": [
+    {
+      "queue_position": "FS1",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/National Counter Terrorism Authority (NaCTA) Act, 2013.pdf",
+      "document_id": "a004f76a4573d7931d0ee0d5f8ac4fa6aad4e0c5ed3ca1952ab4d977989be14f",
+      "reason": "Security coordination deprioritized for underrepresented civilian subjects."
+    },
+    {
+      "queue_position": "FS2",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/National Logistics Corporation Act, 2023.pdf",
+      "document_id": "cc94b67525cd8dc3b1948df776130898991e058d98efe700f7e245302a35c192",
+      "reason": "Corporate-governance subject overlaps earlier public authority material."
+    },
+    {
+      "queue_position": "FL1",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Cantonments Ordinance, 2002 (CXXXVII)(Repealed by Act No. XLVII of 2023).pdf",
+      "document_id": "622cb93ca7252b9d35cc3fc3a2e1314343754a7d45ce1e8ff343af30a33b57e9",
+      "reason": "Historical cantonments instrument with repeal/version concerns."
+    },
+    {
+      "queue_position": "FL2",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Law Reforms Ordinance, 1972.pdf",
+      "document_id": "9bb8a7cf15347a87d67b56ea5a536a9a83720a038ca6d825a815ec180364e638",
+      "reason": "Omnibus amendments require cross-instrument and version resolution."
+    },
+    {
+      "queue_position": "FL3",
+      "source_pdf": "pakistan_code_pdfs/pakistan_code_pdfs/Electricity Act, 1910.pdf",
+      "document_id": "30a8675af4f5a07689667b985bb187a9e402bfcdafd52e87912f51a7782f4780",
+      "reason": "Historical electricity statute needs separate adaptation and version review."
+    },
+    {
+      "queue_position": "KS2",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/The Essential Personnel (Registration) Ordinance, 1948 [1447].pdf",
+      "document_id": "31e05ffb9d143649001dc6f3c924eaa59c131ce874a211bc74f4f611ba1aec09",
+      "reason": "Historical registration instrument lacks a verified KP territorial anchor in this screen."
+    },
+    {
+      "queue_position": "KS3",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/The West Pakistan Requisitioned Land (Continuance) Act, 1958 [988].pdf",
+      "document_id": "ede0ffd8500f12824eb067c9d49e0be82a0a9c379707e7f02b5fb6db0d87fae2",
+      "reason": "West Pakistan land instrument requires separate KP adaptation review."
+    },
+    {
+      "queue_position": "KS4",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/The Khyber Pakhtunkhwa, Abolition Of Haq-I-Tora Act, 1946 [862].pdf",
+      "document_id": "5e467885d4290c0c066c4a2fc5748cc190bd9700fc3b6373e0e92112ad9d74a6",
+      "reason": "Historical penal topic deprioritized for new provincial subjects."
+    },
+    {
+      "queue_position": "KS5",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/THE WEST PAKISTAN PROHIBITION OF OPIUM SMOKING ORDINANCE, 1960 [823].pdf",
+      "document_id": "d40e7aa205c2d8dd107f1d0e0fa89a603de8edf8233f4eb866aa20c7612604c8",
+      "reason": "West Pakistan ordinance needs territorial adaptation review and overlaps drug regulation."
+    },
+    {
+      "queue_position": "KS7",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/Amendment in Section 417 in the “Criminal Procedure Code, 1898_ [1613].pdf",
+      "document_id": "a6f4c857a28b430b283d07c1d051127d56104d00d6ec26a8d2dcadb3cbf56558",
+      "reason": "PDF body gives a different amendment identity from its filename; narrow amendment deferred."
+    },
+    {
+      "queue_position": "KS8",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/Advisers and Special Assistants to the Chief Minister (Appointment) Act, 1989 [537].pdf",
+      "document_id": "42a480cb45946af68424d4b0a040e012210a684405ed9608f3532b216cb25918",
+      "reason": "Government appointments overlap earlier institutional-governance coverage."
+    },
+    {
+      "queue_position": "KL1",
+      "source_pdf": "kp_code_pdfs/kp_code_pdfs/THE WEST PAKISTAN (ADAPTATION AND REPEAL OF LAWS) ACT, 1957 [1000].pdf",
+      "document_id": "4438a2012567949add9634d00e018075d196471e33c5ee4892612c608d5e8d9a",
+      "reason": "Same West Pakistan adaptation and repeal instrument as PL2; uncertain province-specific scope."
+    },
+    {
+      "queue_position": "PS1",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/64.pdf",
+      "document_id": "5aa8c5fc4567ccff2f62cb9628eb058a9d07be21662c68afc967ed58a7809329",
+      "reason": "Operative extent still says West Pakistan; Punjab classification needs adaptation review."
+    },
+    {
+      "queue_position": "PS2",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/2762.pdf",
+      "document_id": "be80d9f412b07bad0816f3a0234c50cd90ef534b15d783b85a96026c5834ed06",
+      "reason": "Omnibus finance amendments and time-limited relaxations require separate version review."
+    },
+    {
+      "queue_position": "PL2",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/77.pdf",
+      "document_id": "94218f4c085234fa7ebb5bb54da46bb7421a9825013206ecb0a45f5d7be80aa7",
+      "reason": "Same West Pakistan adaptation and repeal instrument as KL1; no uniquely Punjab classification."
+    },
+    {
+      "queue_position": "PL4",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/212.pdf",
+      "document_id": "820b848b77144fb57a6e529d1b57511003d5391d58fc8f06ff3338656ec7ed44",
+      "reason": "Land revenue and record administration are close to Batch 01 land-record coverage."
+    },
+    {
+      "queue_position": "PL5",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/15.pdf",
+      "document_id": "bb781df236ca799d0e7a3179b5c87b7dcea54f7453eee0d3a88fcb5fb9291b40",
+      "reason": "General Stamp Act adaptation duplicates a competing base-instrument family at SL1."
+    },
+    {
+      "queue_position": "PL6",
+      "source_pdf": "punjab_laws_pdfs/punjab_laws_pdfs/8c.pdf",
+      "document_id": "8a818c28f26f34b3fb269536e23efe35a209be214aa1c1b7b03ff40edc1013e4",
+      "reason": "General Transfer of Property Act requires province-specific version review."
+    },
+    {
+      "queue_position": "SS1",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Sindh_Child_Marriages_Restraint_Rules,_2016.pdf",
+      "document_id": "b3eb3b922f427c82c234e3f870c648f6f5528251c44c879c069ef57b190a4307",
+      "reason": "Companion rules overlap the Batch 01 child-marriages instrument and the compilation has template filler."
+    },
+    {
+      "queue_position": "SS4",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/West Pakistan Family Court Rules,1965..pdf",
+      "document_id": "819761a3407d074b508a4d2d1f1054f116071325cf358c868eece23f36ce2569",
+      "reason": "West Pakistan rules have no verified Sindh-specific applicability in this screen."
+    },
+    {
+      "queue_position": "SS5",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Prevention of Smuggling of Migrants Act & Rules.pdf",
+      "document_id": "22643d4eb0c1a5fb51248a170255092ac9ba1981809e0ff88c935ed8ca811af6",
+      "reason": "Federal migrant-smuggling Act and rules inside a Sindh compilation."
+    },
+    {
+      "queue_position": "SS7",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Partnership Act, 1932 (Amendments upto date).pdf",
+      "document_id": "a62fbdddb882ec2a2db383930704d8b58a2c04bceb0b5e6c655392a1f65f1e1b",
+      "reason": "Mixed base Partnership Act and provincial amendment require separate applicability review."
+    },
+    {
+      "queue_position": "SS8",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Juvenile Justice System Act, 2018. (Amendments upto date).pdf",
+      "document_id": "4df7085895fec170c9d343f0d99e89209db8b7485443c8094af13bcca7c7caa8",
+      "reason": "General juvenile-justice instrument; the Sindh library cover is insufficient."
+    },
+    {
+      "queue_position": "SS9",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/THE TORTURE AND CUSTODIAL DEATH (PREVENTION AND PUNISHMENT) ACT, 2022.pdf",
+      "document_id": "25cb19feb0d12e552cf60d3c4d4cc0c429fb16150233c199753962c0492d6c8d",
+      "reason": "Federal torture statute in a Sindh compilation."
+    },
+    {
+      "queue_position": "SS11",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Protection against Harassment of Women at the Workplace Act, 2010 (Amendments upto date).pdf",
+      "document_id": "0914bce7003581cf46ca47f172e5573737a7c83b13dc4734aa24b156b0e7b4cf",
+      "reason": "Federal workplace-harassment base text in a Sindh compilation."
+    },
+    {
+      "queue_position": "SS12",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Muslim Family Laws Ordinance.1961 (Amendments upto date).pdf",
+      "document_id": "c4610d8fde1c15c51db6b72a74741d20d96281c53b7ca87390d0bcd0097b1174",
+      "reason": "General family-law ordinance; provincial application unresolved."
+    },
+    {
+      "queue_position": "SS13",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/General Clauses Act,1897.pdf",
+      "document_id": "6a64df45a6159ff034a7c2f93266134bb2771e827a37a5563f74263decd7c4ec",
+      "reason": "General Clauses Act; provincial library compilation does not establish Sindh scope."
+    },
+    {
+      "queue_position": "SS14",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Anti_rape_act.pdf",
+      "document_id": "bd84ed2c4207c6cd66efb5f957803380826942b55f7f66ad028082bbbc8207da",
+      "reason": "Federal Act overlaps the subject and instrument family visible in the corpus."
+    },
+    {
+      "queue_position": "SL1",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Stamp Act, 1899.pdf",
+      "document_id": "b9e37171b127950d717ef9ba043cd55f6891b2efe53bee26ccd0c4fc0875a677",
+      "reason": "Stamp Act compilation has conflicting amendment metadata and overlaps the PL5 base instrument."
+    },
+    {
+      "queue_position": "SL2",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/QANUN-E-SHAHADAT-ORDER1984-Amendment-up-to-date-2025.pdf",
+      "document_id": "c6cfe124461d01fd04f3181ab96e4f712511d2214f801ef9b4cd6ad5cd688ee9",
+      "reason": "Federal evidence order and amendments in a Sindh compilation."
+    },
+    {
+      "queue_position": "SL3",
+      "source_pdf": "sindh_laws_pdfs/sindh_laws_pdfs/Control of Narcotic Substances Act, 1997 (Amendments upto date).pdf",
+      "document_id": "5a645a605c00ffaa7f2b4b79872287783e737f49160f229e6831973736b49ea2",
+      "reason": "Federal narcotics compilation overlaps the selected provincial narcotics subject."
+    }
+  ]
+}
